@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<TfrxReport Tag="24" Version="5.2.3" DotMatrixReport="False" IniFile="\Software\Fast Reports" PreviewOptions.AllowEdit="False" PreviewOptions.Buttons="3577" PreviewOptions.Zoom="1" PrintOptions.Printer="Por defecto" PrintOptions.PrintOnSheet="0" ReportOptions.CreateDate="42208.4528933449" ReportOptions.Description.Text="" ReportOptions.LastChange="45345.3350048611" ScriptLanguage="PascalScript" ScriptText.Text="begin&#13;&#10;  CargarLogoEmp(pcLogo);&#13;&#10;end." ShowProgress="False">
+  <Datasets>
+    <item DataSet="dbEmpresa" DataSetName="Empresa"/>
+    <item DataSet="dbInforme" DataSetName="Cita"/>
+  </Datasets>
+  <TfrxDataPage Name="Data" Height="1000" Left="0" Top="0" Width="1000"/>
+  <TfrxReportPage Name="Page1" Font.Charset="1" Font.Color="0" Font.Height="-9" Font.Name="Arial" Font.Style="0" PaperWidth="215.9" PaperHeight="139.7" PaperSize="256" LeftMargin="9.906" RightMargin="9.906" TopMargin="9.906" BottomMargin="9.906" ColumnWidth="0" ColumnPositions.Text="" LargeDesignHeight="True" HGuides.Text="" VGuides.Text="">
+    <TfrxPictureView Name="pcLogo" Left="2.55906" Top="17.45671" Width="164.37013" Height="85" HightQuality="False" Transparent="False" TransparentColor="16777215"/>
+    <TfrxPageHeader Name="PageHeader1" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="367.82684" Left="0" Top="18.89765" Width="741.12047864">
+      <TfrxShapeView Name="Shape1" Left="379" Top="4" Width="356.01577" Height="229.57483" Curve="1" Frame.Width="0.5" Shape="skRoundRectangle"/>
+      <TfrxMemoView Name="Memo3" Left="103.10235" Top="101.25201" Width="250" Height="19.77953" DataSet="dbInforme" DataSetName="Cita" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="0" ParentFont="False" Text="[Cita.&#34;NumeroNit&#34;]"/>
+      <TfrxMemoView Name="Memo4" Left="12.88188" Top="243.1812" Width="68.66141" Height="23.55906" Font.Charset="0" Font.Color="-16777208" Font.Height="-19" Font.Name="Tahoma" Font.Style="1" HAlign="haRight" ParentFont="False" Text="Fecha:"/>
+      <TfrxMemoView Name="Memo5" Left="84.54329" Top="243.1812" Width="643.07112" Height="23.55906" DataSet="dbInforme" DataSetName="Cita" DisplayFormat.FormatStr="mm.dd.aaaa" DisplayFormat.Kind="fkDateTime" Font.Charset="0" Font.Color="-16777208" Font.Height="-19" Font.Name="Tahoma" Font.Style="0" ParentFont="False" Text="[FormatDateTime('dddd, dd &#34;de&#34; mmmm &#34;del&#34; yyyy',&#60;Cita.&#34;FechaIni&#34;&#62;)]"/>
+      <TfrxMemoView Name="Memo6" Left="19.10235" Top="139.67718" Width="80" Height="19.77953" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="1" HAlign="haRight" ParentFont="False" Text="Médico :"/>
+      <TfrxMemoView Name="Memo7" Left="103.10235" Top="139.67718" Width="250" Height="19.77953" DataField="NombreUsr" DataSet="dbInforme" DataSetName="Cita" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="0" ParentFont="False" Text="[Cita.&#34;NombreUsr&#34;]"/>
+      <TfrxMemoView Name="Memo8" Left="103.10235" Top="159.67718" Width="250" Height="19.77953" DataSet="dbInforme" DataSetName="Cita" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="0" ParentFont="False" Text="[Cita.&#34;NombreEsp&#34;]"/>
+      <TfrxMemoView Name="Memo9" Left="103.10235" Top="121.25201" Width="250" Height="19.77953" DataSet="dbInforme" DataSetName="Cita" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="0" ParentFont="False" Text="[Cita.&#34;NombreBen&#34;]"/>
+      <TfrxMemoView Name="Memo10" Left="19.10235" Top="121.25201" Width="80" Height="19.77953" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="1" HAlign="haRight" ParentFont="False" Text="Nombre :"/>
+      <TfrxMemoView Name="Memo11" Left="15.10235" Top="269.74026" Width="110.23624" Height="23.55906" Font.Charset="0" Font.Color="-16777208" Font.Height="-19" Font.Name="Tahoma" Font.Style="1" ParentFont="False" Text="Hora Cita :"/>
+      <TfrxMemoView Name="Memo12" Left="124.67718" Top="269.74026" Width="144.17316" Height="23.55906" DataSet="dbInforme" DataSetName="Cita" DisplayFormat.FormatStr="hh:mm am/pm" DisplayFormat.Kind="fkDateTime" Font.Charset="0" Font.Color="-16777208" Font.Height="-19" Font.Name="Tahoma" Font.Style="0" ParentFont="False" Text="[Cita.&#34;FechaIni&#34;]"/>
+      <TfrxMemoView Name="Memo13" Left="386.2047" Top="30" Width="338.45671" Height="197.57483" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Tahoma" Font.Style="1" ParentFont="False" Text="1. Si por algún motivo no puede asistir a la consulta debe cancelarla comunicándose a nuestras líneas 3168343174&#13;&#10;&#13;&#10;2. Favor presentarse con todas las medidas de bioseguridad relacionadas al COVID-19.&#13;&#10;&#13;&#10;3. Favor presentarse 10 minutos antes de la cita indicada y anunciarse con el personal de línea de frente, ya que le brindaremos una atención oportuna al momento de su consulta.&#13;&#10;&#13;&#10;4. Nuestra infraestructura es importante para cada uno de nuestros usuarios, permitiendo tener un confort al momento de su atención.&#13;&#10;¡¡¡Cuidémosla!!!&#13;&#10;&#13;&#10;5.Estamos en constante mejoramiento, diligenciar nuestras encuestas de satisfacción es importante para nosotros, ¡¡¡contamos con su opinión!!!"/>
+      <TfrxMemoView Name="Memo14" Left="433.10235" Top="10" Width="280" Height="18.89765" Font.Charset="0" Font.Color="-16777208" Font.Height="-13" Font.Name="Tahoma" Font.Style="1" HAlign="haCenter" ParentFont="False" Text="! ! !  R E C U E R D E  ! ! ! ! ! "/>
+      <TfrxMemoView Name="Memo22" Left="4" Top="299" Width="732" Height="18.89765" Font.Charset="0" Font.Color="-16777208" Font.Height="-13" Font.Name="Tahoma" Font.Style="1" HAlign="haCenter" ParentFont="False" Text=""/>
+      <TfrxLineView Name="Line1" Left="0" Top="319" Width="740" Height="0" Color="0" Frame.Typ="4" Frame.Width="0.5"/>
+      <TfrxMemoView Name="Memo15" Left="22.70872" Top="158.85838" Width="80" Height="19.77953" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="1" HAlign="haRight" ParentFont="False" Text="Especialidad :"/>
+      <TfrxMemoView Name="Memo1" Left="49.13389" Top="15.11812" Width="437" Height="23.55906" Font.Charset="0" Font.Color="-16777208" Font.Height="-12" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="[Empresa.&#34;NombreEmpr&#34;]"/>
+      <TfrxMemoView Name="Memo18" Left="179.5906" Top="39.11812" Width="171.48021" Height="20" Font.Charset="0" Font.Color="-16777208" Font.Height="-13" Font.Name="Tahoma" Font.Style="5" HAlign="haCenter" ParentFont="False" Text="ASIGNACION DE CITA"/>
+      <TfrxMemoView Name="Memo2" Left="19.10235" Top="101.25201" Width="80" Height="19.77953" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="1" HAlign="haRight" ParentFont="False" Text="Documento :"/>
+      <TfrxMemoView Name="Memo16" Left="24.45671" Top="178.41744" Width="76.22047" Height="23.55906" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="1" ParentFont="False" Text="      Direccion: "/>
+      <TfrxMemoView Name="Memo17" Left="15.11812" Top="321.26005" Width="325.66945" Height="34.89765" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="1" ParentFont="False" Text="OBSERVACION: [Cita.&#34;Descripcion&#34;]"/>
+      <TfrxMemoView Name="CitaDireccion" Left="102.04731" Top="177.63791" Width="249.44898" Height="18.89765" DataField="Direccion" DataSet="dbInforme" DataSetName="Cita" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="0" ParentFont="False" Text="[Cita.&#34;Direccion&#34;]"/>
+    </TfrxPageHeader>
+    <TfrxPageFooter Name="PageFooter1" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="30" Left="0" Top="529.1342" Width="741.12047864">
+      <TfrxMemoView Name="Memo25" Left="0" Top="4" Width="617.63791" Height="24" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" ParentFont="False" Text="[Cita.&#34;NombreSede&#34;] - [Empresa.&#34;NombreEmpr&#34;] NIT: [FormatFloat('#,##0',&#60;Empresa.&#34;NumeroNit&#34;&#62;)]-[Empresa.&#34;Chequeo&#34;]&#13;&#10;[Cita.&#34;Direccion&#34;]  TEL: [&#60;Empresa.&#34;Telefono&#34;&#62;]">
+        <Formats>
+          <item/>
+          <item/>
+          <item/>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="Memo26" Left="640" Top="4" Width="100" Height="18" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" HAlign="haRight" ParentFont="False" Text="Pagina [Page]"/>
+      <TfrxLineView Name="Line9" Left="0" Top="2" Width="740" Height="0" Color="0" Frame.Color="8421504" Frame.Width="0.5" Diagonal="True"/>
+    </TfrxPageFooter>
+    <TfrxChild Name="Child1" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="22.67718" Left="0" Top="445.98454" Width="741.12047864"/>
+  </TfrxReportPage>
+</TfrxReport>

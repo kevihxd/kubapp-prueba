@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<TfrxReport Tag="464" Version="5.2.3" DotMatrixReport="False" IniFile="\Software\Fast Reports" PreviewOptions.AllowEdit="False" PreviewOptions.Buttons="3577" PreviewOptions.Zoom="1" PrintOptions.Printer="Por defecto" PrintOptions.PrintOnSheet="0" ReportOptions.CreateDate="45385.6844932176" ReportOptions.Description.Text="" ReportOptions.LastChange="45878.4093259838" ScriptLanguage="PascalScript" ScriptText.Text=" var   &#13;&#10;  ds: TfrxDataSet;&#13;&#10;  list: TStringList;&#13;&#10;    &#13;&#10;  DatoInf1, DatoInf2,DatoInf3,DatoInf4: String;  &#13;&#10; &#13;&#10;    &#13;&#10;  // --- NUEVAS VARIABLES PARA GUARDAR EL RESULTADO ('X' o vacío) ---&#13;&#10;  Resultado1, Resultado2: String;&#13;&#10; &#13;&#10;    &#13;&#10;  begin&#13;&#10;  CargarLogoEmp(pcLogo);&#13;&#10;  CargarFirmaUsr(pcFirmaUsr,&#60;Ingreso.&#34;MedicoId&#34;&#62;);&#13;&#10;&#13;&#10;  ds := Report.GetDataset('Ingreso');&#13;&#10;  list := TStringList.Create;&#13;&#10;  ds.GetFieldList(list);&#13;&#10;&#13;&#10;  // Se lee cada campo. Si el campo no existe en la base de datos, la variable quedará vacía.&#13;&#10;  if list.IndexOf('DatoInf1') &#62;= 0 then DatoInf1 := ds.Value['DatoInf1'] else DatoInf1 := '';&#13;&#10;  if list.IndexOf('DatoInf2') &#62;= 0 then DatoInf2 := ds.Value['DatoInf2'] else DatoInf2 := '';&#13;&#10;  if list.IndexOf('DatoInf3') &#62;= 0 then DatoInf3 := ds.Value['DatoInf3'] else DatoInf3 := '';&#13;&#10;  if list.IndexOf('DatoInf4') &#62;= 0 then DatoInf4 := ds.Value['DatoInf4'] else DatoInf4 := '';      &#13;&#10;    &#13;&#10;&#13;&#10;                  &#13;&#10;&#13;&#10;   // Al final de este bloque, las variables Resultado1, Resultado2, etc.,&#13;&#10;  // están listas para ser usadas en el diseño del reporte.&#13;&#10;&#13;&#10;end.      &#13;&#10;  " ShowProgress="False">
+  <Datasets>
+    <item DataSet="dbInforme" DataSetName="Ingreso"/>
+    <item DataSet="dbEmpresa" DataSetName="Empresa"/>
+    <item DataSet="dbParams" DataSetName="Historia"/>
+  </Datasets>
+  <TfrxDataPage Name="Data" Height="1000" Left="0" Top="0" Width="1000"/>
+  <TfrxReportPage Name="Page1" PaperWidth="215.9" PaperHeight="279.4" PaperSize="1" LeftMargin="10" RightMargin="10" TopMargin="10" BottomMargin="10" ColumnWidth="0" ColumnPositions.Text="" HGuides.Text="" VGuides.Text="">
+    <TfrxPageHeader Name="PageHeader1" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="86.03154" Left="0" Top="18.89765" Width="740.409927" OnBeforePrint="PageHeader1OnBeforePrint" Stretched="True">
+      <TfrxPictureView Name="pcLogo" Left="0.55906" Top="2.55906" Width="136.06308" Height="79.37013" HightQuality="False" Transparent="False" TransparentColor="16777215"/>
+      <TfrxLineView Name="Line1" Left="0" Top="1.89765" Width="740.40944882" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxLineView Name="Line3" Left="566.9295" Top="1.89765" Width="0" Height="79.37013" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line4" Left="0" Top="82.48825" Width="740.409448818898" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxLineView Name="Line5" Left="142.50402" Top="56.91342" Width="597.16574" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxLineView Name="Line6" Left="566.9295" Top="22.89765" Width="173.48031496063" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxMemoView Name="Memo1" Left="143.62214" Top="2.55906" Width="423.30736" Height="49.13389" Font.Charset="1" Font.Color="-16777208" Font.Height="-12" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="PLANILLA DE FIRMAS DE ASISTENCIA"/>
+      <TfrxMemoView Name="Memo5" Left="143.62214" Top="56.13389" Width="419.52783" Height="26.45671" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="PROCESO: ATENCIÓN DOMICILIARIA Y CONSULTA EXTERNA"/>
+      <TfrxMemoView Name="Memo6" Left="567.48856" Top="2.77953" Width="173.85838" Height="18.89765" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="Código: PADCE-FO-01"/>
+      <TfrxMemoView Name="Memo7" Left="567.26809" Top="22.67718" Width="173.85838" Height="30.23624" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="Fecha de Aprobación: &#13;&#10;28/08/2023"/>
+      <TfrxMemoView Name="Memo8" Left="571.04762" Top="57.13389" Width="170.07885" Height="22.67718" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="Versión: 04"/>
+      <TfrxLineView Name="Line7" Left="0" Top="2" Width="0" Height="79.37013" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line8" Left="739.89023" Top="2" Width="0" Height="79.37013" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line2" Left="139.84261" Top="3.77953" Width="0" Height="79.37013" Color="0" Frame.Typ="1"/>
+    </TfrxPageHeader>
+    <TfrxMasterData Name="MasterData1" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="68.03154" Left="0" Top="321.26005" Width="740.409927" OnAfterPrint="MasterData1OnAfterPrint" OnBeforePrint="MasterData1OnBeforePrint" ColumnWidth="0" ColumnGap="0" DataSet="dbInforme" DataSetName="Ingreso" RowCount="0" Stretched="True">
+      <TfrxMemoView Name="Memo2" Left="0" Top="0" Width="41.57483" Height="68.03149606" StretchMode="smMaxHeight" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" Frame.Typ="13" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="[Line]"/>
+      <TfrxMemoView Name="Memo3" Left="40.69295" Top="0" Width="132.28355" Height="68.03149606" StretchMode="smMaxHeight" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" Frame.Typ="13" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="[DatoInf1]"/>
+      <TfrxMemoView Name="Memo4" Left="172.9765" Top="0" Width="86.92919" Height="68.03149606" StretchMode="smMaxHeight" DisplayFormat.FormatStr="hh:nn" DisplayFormat.Kind="fkDateTime" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" Frame.Typ="13" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="[DatoInf2]"/>
+      <TfrxMemoView Name="Memo21" Left="259.90569" Top="0" Width="86.92919" Height="68.03149606" StretchMode="smMaxHeight" DisplayFormat.FormatStr="hh:nn" DisplayFormat.Kind="fkDateTime" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" Frame.Typ="13" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="[DatoInf3]"/>
+      <TfrxPictureView Name="pcFirmaUsr" Left="544.25232" Top="0" Width="196.91337118" Height="68.03150827" Frame.Typ="15" HightQuality="False" Transparent="False" TransparentColor="16777215"/>
+      <TfrxPictureView Name="imFirma" Left="347.71676" Top="0" Width="196.91337118" Height="68.03150827" Frame.Typ="15" HightQuality="False" Transparent="False" TransparentColor="16777215"/>
+    </TfrxMasterData>
+    <TfrxMasterData Name="MasterData2" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="132.28355" Left="0" Top="166.29932" Width="740.409927" AllowSplit="True" ColumnWidth="0" ColumnGap="0" DataSet="dbParams" DataSetName="Historia" RowCount="0" Stretched="True">
+      <TfrxMemoView Name="Memo25" Left="0" Top="113.3859" Width="41.57483" Height="18.89765" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" Frame.Typ="13" Fill.BackColor="15000804" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="No."/>
+      <TfrxMemoView Name="Memo26" Left="40.69295" Top="113.3859" Width="132.28355" Height="18.89765" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" Frame.Typ="13" Fill.BackColor="15000804" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="FECHA DE ATENCIÓN"/>
+      <TfrxMemoView Name="Memo27" Left="172.9765" Top="113.3859" Width="86.92919" Height="18.89765" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" Frame.Typ="13" Fill.BackColor="15000804" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="HORA  INICIO"/>
+      <TfrxMemoView Name="Memo28" Left="259.90569" Top="113.3859" Width="86.92919" Height="18.89765" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" Frame.Typ="13" Fill.BackColor="15000804" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="HORA  FIN"/>
+      <TfrxMemoView Name="Memo29" Left="346.83488" Top="113.3859" Width="196.53556" Height="18.89765" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" Frame.Typ="13" Fill.BackColor="15000804" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="FIRMA DE PACIENTE O CUIDADOR"/>
+      <TfrxMemoView Name="Memo30" Left="543.37044" Top="113.3859" Width="196.53556" Height="18.89765" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" Frame.Typ="15" Fill.BackColor="15000804" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="FIRMA DEL PROFESIONAL"/>
+      <TfrxLineView Name="Line10" Left="0.22047" Top="55.25201" Width="740.40944882" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxMemoView Name="Memo9" Left="0" Top="0" Width="139.84261" Height="26.45671" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="NOMBRE:"/>
+      <TfrxLineView Name="Line11" Left="0.22047" Top="27.45671" Width="740.40944882" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxMemoView Name="Memo10" Left="143.84261" Top="0" Width="283.46475" Height="26.45671" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" GapX="12" ParentFont="False" VAlign="vaCenter" Text="[Ingreso.&#34;NombreBen&#34;]"/>
+      <TfrxMemoView Name="Memo11" Left="437.77984" Top="0" Width="136.06308" Height="26.45671" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="IDENTIFICACIÓN:"/>
+      <TfrxMemoView Name="Memo12" Left="568.70903" Top="0" Width="166.29932" Height="26.45671" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" GapX="12" ParentFont="False" VAlign="vaCenter" Text="[Ingreso.&#34;TipoDoc&#34;] No. [Ingreso.&#34;NumeroNit&#34;] ">
+        <Formats>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="Memo13" Left="0" Top="28.45671" Width="139.84261" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="DIRECCIÓN:"/>
+      <TfrxMemoView Name="Memo14" Left="437.77984" Top="28.45671" Width="136.06299213" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="TELEFONO:"/>
+      <TfrxMemoView Name="Memo15" Left="568.70903" Top="28.45671" Width="166.29932" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" GapX="12" ParentFont="False" VAlign="vaCenter" Text="[Ingreso.&#34;Telefono&#34;]"/>
+      <TfrxMemoView Name="Memo16" Left="143.84261" Top="28.45671" Width="283.46475" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" GapX="12" ParentFont="False" VAlign="vaCenter" Text="[Ingreso.&#34;Direccion&#34;]"/>
+      <TfrxMemoView Name="Memo17" Left="0.22047" Top="56.25201" Width="139.84261" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="ASEGURADORA:"/>
+      <TfrxMemoView Name="Memo18" Left="143.84261" Top="56.25201" Width="283.46475" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-8" Font.Name="Verdana" Font.Style="0" GapX="12" ParentFont="False" VAlign="vaCenter" Text="[Ingreso.&#34;NombreFdo&#34;]">
+        <Formats>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="Memo19" Left="438.64595" Top="56.25201" Width="136.06299213" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="PROCESO:"/>
+      <TfrxMemoView Name="Memo20" Left="568.70903" Top="56.25201" Width="166.29932" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" GapX="12" ParentFont="False" VAlign="vaCenter" Text=""/>
+      <TfrxLineView Name="Line12" Left="0.22047" Top="83.82684" Width="740.40944882" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxLineView Name="Line13" Left="140.06308" Top="0.44094" Width="0" Height="109.60637" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line14" Left="438.64595" Top="0.44094" Width="0" Height="83.14966" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line15" Left="567.14997" Top="0.44094" Width="0" Height="83.14966" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line16" Left="740.66976" Top="0.44094" Width="0" Height="109.60637" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line17" Left="0.22047" Top="0.44094" Width="0" Height="109.60637" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line9" Left="0" Top="0" Width="740.40944882" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxMemoView Name="Memo23" Left="1.25201" Top="83.81107" Width="139.84261" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="PROCEDIMIENTO:"/>
+      <TfrxMemoView Name="Memo24" Left="144.87415" Top="83.81107" Width="582.04762" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" GapX="12" ParentFont="False" VAlign="vaCenter" Text="[DatoInf4]"/>
+      <TfrxLineView Name="Line18" Left="0" Top="110.60637" Width="740.40944882" Height="0" Color="0" Frame.Typ="4"/>
+    </TfrxMasterData>
+  </TfrxReportPage>
+</TfrxReport>

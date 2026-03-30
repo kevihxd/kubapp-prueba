@@ -1,0 +1,966 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AttachedDocument xmlns="urn:oasis:names:specification:ubl:schema:xsd:AttachedDocument-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:ccts="urn:un:unece:uncefact:data:specification:CoreComponentTypeSchemaModule:2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" xmlns:xades141="http://uri.etsi.org/01903/v1.4.1#">
+<cbc:UBLVersionID>UBL 2.1</cbc:UBLVersionID>
+<cbc:CustomizationID>Documentos adjuntos</cbc:CustomizationID>
+<cbc:ProfileID>Factura Electrónica de Venta</cbc:ProfileID>
+<cbc:ProfileExecutionID>1</cbc:ProfileExecutionID>
+<cbc:ID>31794</cbc:ID>
+<cbc:IssueDate>2025-07-10</cbc:IssueDate>
+<cbc:IssueTime>14:23:58-05:00</cbc:IssueTime>
+<cbc:DocumentType>Contenedor de Factura Electrónica</cbc:DocumentType>
+<cbc:ParentDocumentID>F80084</cbc:ParentDocumentID>
+<cac:SenderParty>
+<cac:PartyTaxScheme>
+<cbc:RegistrationName>IPS CLINICAL HOUSE S.A.S</cbc:RegistrationName>
+<cbc:CompanyID schemeAgencyID="195" schemeID="8" schemeName="31">900752620</cbc:CompanyID>
+<cbc:TaxLevelCode>R-99-PN</cbc:TaxLevelCode>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:PartyTaxScheme>
+</cac:SenderParty>
+<cac:ReceiverParty>
+<cac:PartyTaxScheme>
+<cbc:RegistrationName>ENTIDAD PROMOTORA DE SALUD SANITAS S.A.S. - EN INTERVENCION BAJO LA MEDIDA DE TOMA DE POSESION</cbc:RegistrationName>
+<cbc:CompanyID schemeAgencyID="195" schemeID="6" schemeName="31">800251440</cbc:CompanyID>
+<cbc:TaxLevelCode>O-13;O-15;O-23</cbc:TaxLevelCode>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:PartyTaxScheme>
+</cac:ReceiverParty>
+<cac:Attachment>
+<cac:ExternalReference>
+<cbc:MimeCode>text/xml</cbc:MimeCode>
+<cbc:EncodingCode>UTF-8</cbc:EncodingCode>
+<cbc:Description><![CDATA[<?xml version="1.0" encoding="utf-8"?>
+<Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:sts="dian:gov:co:facturaelectronica:Structures-2-1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2 http://docs.oasis-open.org/ubl/os-UBL-2.1/xsd/maindoc/UBL-Invoice-2.1.xsd">
+<ext:UBLExtensions>
+<ext:UBLExtension>
+<ext:ExtensionContent>
+<sts:DianExtensions>
+<sts:InvoiceControl>
+<sts:InvoiceAuthorization>18764081304362</sts:InvoiceAuthorization>
+<sts:AuthorizationPeriod>
+<cbc:StartDate>2024-10-09</cbc:StartDate>
+<cbc:EndDate>2026-10-09</cbc:EndDate>
+</sts:AuthorizationPeriod>
+<sts:AuthorizedInvoices>
+<sts:Prefix>F</sts:Prefix>
+<sts:From>40001</sts:From>
+<sts:To>100000</sts:To>
+</sts:AuthorizedInvoices>
+</sts:InvoiceControl>
+<sts:InvoiceSource>
+<cbc:IdentificationCode listAgencyID="6" listAgencyName="United Nations Economic Commission for Europe" listSchemeURI="urn:oasis:names:specification:ubl:codelist:gc:CountryIdentificationCode-2.1">CO</cbc:IdentificationCode>
+</sts:InvoiceSource>
+<sts:SoftwareProvider>
+<sts:ProviderID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeID="8" schemeName="31">900752620</sts:ProviderID>
+<sts:SoftwareID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">a9831b29-bc0d-4e0c-b16a-c5b9746a25cd</sts:SoftwareID>
+</sts:SoftwareProvider>
+<sts:SoftwareSecurityCode schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">972c255a3c3cf5b905852c8bee6d891317561cd390da8b45d055f7cdf54dbde5550a762a57817a8501b9eda4413ad5ea</sts:SoftwareSecurityCode>
+<sts:AuthorizationProvider>
+<sts:AuthorizationProviderID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeID="4" schemeName="31">800197268</sts:AuthorizationProviderID>
+</sts:AuthorizationProvider>
+<sts:QRCode>https://catalogo-vpfe.dian.gov.co/document/searchqr?documentkey=c7f0e5d6c4eca778d928bff629785ae9d18fc78f564ad03f7aba4974a024f3dcfa71eaef4478bb3be32719de1edcaf1e</sts:QRCode>
+</sts:DianExtensions>
+</ext:ExtensionContent>
+</ext:UBLExtension>
+<ext:UBLExtension><ext:ExtensionContent><ds:Signature Id="xmldsig-10d050c2-45fe-4176-b02c-a7b2b2706275"><ds:SignedInfo>
+<ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+<ds:Reference Id="xmldsig-10d050c2-45fe-4176-b02c-a7b2b2706275-ref0" URI="">
+<ds:Transforms>
+<ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+</ds:Transforms>
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>tyb3W7/aXeo/KNfUsI+AW+7/Nj3oyNzN2hPMbFaCrRM=</ds:DigestValue>
+</ds:Reference>
+<ds:Reference URI="#xmldsig-0a2d9f4c-4574-497c-ad0a-c5baa582291a-keyinfo">
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>0mzCPauVrplu7P9Pz1utAyo4+PfGQoYZsILlyFfrpF0=</ds:DigestValue>
+</ds:Reference>
+<ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xmldsig-10d050c2-45fe-4176-b02c-a7b2b2706275-signedprops">
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>bMY2TzfdqFkvHssiyoI8LiYJam8cduy1BC49HrkZGkM=</ds:DigestValue>
+</ds:Reference>
+</ds:SignedInfo>
+<ds:SignatureValue Id="xmldsig-10d050c2-45fe-4176-b02c-a7b2b2706275-sigvalue">AeA2oPlP654CZMvUlZ2PhIXOBxN9wxH42Oo5LH9h0kbd6b5nX4xxgoTicVM4OmJW/K3tiguuKM2x
+B3gpfoLf+g3K0E93iunoTpC3UksI/bAVrMgNxacQarQbh8dujYpXCN7BMDI3JJbreBXkO9d3rN4S
+6V4H5F9R1RZq18WMm88A/nL6CxX3ztR2bUX/GcJ3jD6nFRhW6v7a20Iu1WBXxh0Cf98ZjViU6k7a
+FZLPpOO+GbvLwm/yqSwEZ04RLrvb3D8tGm/sR+Hdbv5q6B88B8t0yWm0OGZAtY3n5YmYKvc7mf0d
+G51op0LzmuvEfZ4Jg4lXS11YJu373wo9U2ygBg==</ds:SignatureValue>
+<ds:KeyInfo Id="xmldsig-0a2d9f4c-4574-497c-ad0a-c5baa582291a-keyinfo">
+<ds:X509Data>
+<ds:X509Certificate>MIIIBDCCBeygAwIBAgIIKeW/pIRZ9AAwDQYJKoZIhvcNAQELBQAwgbYxIzAhBgkq
+hkiG9w0BCQEWFGluZm9AYW5kZXNzY2QuY29tLmNvMSYwJAYDVQQDEx1DQSBBTkRF
+UyBTQ0QgUy5BLiBDbGFzZSBJSSB2MzEwMC4GA1UECxMnRGl2aXNpb24gZGUgY2Vy
+dGlmaWNhY2lvbiBlbnRpZGFkIGZpbmFsMRIwEAYDVQQKEwlBbmRlcyBTQ0QxFDAS
+BgNVBAcTC0JvZ290YSBELkMuMQswCQYDVQQGEwJDTzAeFw0yNDEwMTgyMjAxMTJa
+Fw0yNTEwMTgyMjAwMTJaMIIBTzEnMCUGA1UECRMeQVYgMSBFIDExIDE1MiBTRUMg
+UVVJTlRBIFZFTEVaMSgwJgYJKoZIhvcNAQkBFhlnZXJlbmNpYWlwczIwMTVAZ21h
+aWwuY29tMSEwHwYDVQQDExhJUFMgQ0xJTklDQUwgSE9VU0UgUy5BLlMxEzARBgNV
+BAUTCjkwMDc1MjYyMDgxNjA0BgNVBAwTLUVtaXNvciBGYWN0dXJhIEVsZWN0cm9u
+aWNhIC0gUGVyc29uYSBKdXJpZGljYTE7MDkGA1UECxMyRW1pdGlkbyBwb3IgQW5k
+ZXMgU0NEIEFjIDI2IDY5IEMgMDMgVG9ycmUgQiBPZiA3MDExETAPBgNVBAoTCEdF
+UkVOQ0lBMRAwDgYDVQQHDAdDw5pDVVRBMRswGQYDVQQIExJOT1JURSBERSBTQU5U
+QU5ERVIxCzAJBgNVBAYTAkNPMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKC
+AQEAuRfhHRIZ4bjQbhVITqYgNhHzuEOitfHkN8BlrppgJrwrfTEW7Ska0lB4Ktez
+RgJJiCPJRBf/0zCEUCf61+LKky+GbDTU5nqIm+WVfNZmkiq0Rp60+jM2rQvPSo8w
+F4ehhBhy5tUFV/CWALCFZBQDQlZi7js0VspdL7/FLBLoXh7J5eAKyrDF5pyjdERh
+Qgb0N/ll+pv2sBA29l//QWaqvEHWbIZWZvElrpCU5lU0iuGcfhLYoelXztGxzEje
+ruqqBtuHWnfldogl1X5sxXqhfTN3zzjEUTeEZZkttcHQXL3lUUP5E/QAMwefjdPX
+MQDYouinRbf42TqJtJEVydla0QIDAQABo4ICeDCCAnQwDAYDVR0TAQH/BAIwADAf
+BgNVHSMEGDAWgBRA/iZpRzInMtGsIcgu7M+N1TVo6DBvBggrBgEFBQcBAQRjMGEw
+NgYIKwYBBQUHMAKGKmh0dHA6Ly9jZXJ0cy5hbmRlc3NjZC5jb20uY28vQ2xhc2VJ
+SXYzLmNydDAnBggrBgEFBQcwAYYbaHR0cDovL29jc3AuYW5kZXNzY2QuY29tLmNv
+MCQGA1UdEQQdMBuBGWdlcmVuY2lhaXBzMjAxNUBnbWFpbC5jb20wggEhBgNVHSAE
+ggEYMIIBFDCBwAYMKwYBBAGB9EgBAgYJMIGvMIGsBggrBgEFBQcCAjCBnwyBnExh
+IHV0aWxpemFjacOzbiBkZSBlc3RlIGNlcnRpZmljYWRvIGVzdMOhIHN1amV0YSBh
+IGxhIFBDIGRlIEZhY3R1cmFjacOzbiBFbGVjdHLDs25pY2EgeSBEUEMgZXN0YWJs
+ZWNpZGFzIHBvciBBbmRlcyBTQ0QuIEPDs2RpZ28gZGUgQWNyZWRpdGFjacOzbjog
+MTYtRUNELTAwNDBPBgwrBgEEAYH0SAEBAQswPzA9BggrBgEFBQcCARYxaHR0cHM6
+Ly93d3cuYW5kZXNzY2QuY29tLmNvL2RvY3MvRFBDX0FuZGVzU0NELnBkZjAdBgNV
+HSUEFjAUBggrBgEFBQcDAgYIKwYBBQUHAwQwOQYDVR0fBDIwMDAuoCygKoYoaHR0
+cDovL2NybC5hbmRlc3NjZC5jb20uY28vQ2xhc2VJSXYzLmNybDAdBgNVHQ4EFgQU
+Ns6TAy5KyfRUomp80/qO4wT84SgwDgYDVR0PAQH/BAQDAgXgMA0GCSqGSIb3DQEB
+CwUAA4ICAQAFmXclqDbHLp7HMMoX36W23c/IodCV+M6wclgM984OWr/yII/GTEnS
+vxoP+dL8n1lbUpg7Xp9nRAfmWWAb64/gOn98UML9lvGWXF7FhmeKJecLZh6JJRSE
+/d51x4H6HKn6T6Bb4s2jncxHm/L75OCKtUSX/iw4+aAumpbuWb9AaPPo/sDsOaXG
+vvAU36s2RWo+Q/cweNTTTs21bY1dozu1aCHz11UBt1LGjjpbn/1Yrb0DAf6HrNnp
+yswwwVYYdmwuYKsBHW1n+I8h2qbtidr1vpO6alCyTBXLio5RRX9Eazeg8MbWImWM
+PzMWxSRLu05PcJ/CU9Pb3OXMJV01AABYkQpAVER2Kv0QC3bJE8LBsDsHbl5DayFA
+MvBM12XH/kq6rFH23OwlT4RjRPbJUMsm3m2iUnQ7DHfiH3DlsfcseG43sUomvoTA
+l3zCnBhXduASQ5It3V0QpHmNZa9UbdP3+cz9JS8dzHxv/G2xq6FVs86snj6SYzxl
+3kprmgnxTeq7wkbFhHzZ11Jj3MNALlnVwdDXysa0H7Wbdv2MlRpAsiYxyT+wC96K
+cI8R4BPM8ZnaRapnS6PL2a3DeGW+1Gezmk9U1NPYl24qg7NE0lbZk35g9agUPcYt
+S5UPGirYijGt1wB57klxgwxzgMVShlLm+zhavCCaZB/Kx3UJdGQsMg==
+</ds:X509Certificate>
+</ds:X509Data>
+</ds:KeyInfo>
+<ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" xmlns:xades141="http://uri.etsi.org/01903/v1.4.1#" Target="#xmldsig-10d050c2-45fe-4176-b02c-a7b2b2706275"><xades:SignedProperties Id="xmldsig-10d050c2-45fe-4176-b02c-a7b2b2706275-signedprops"><xades:SignedSignatureProperties><xades:SigningTime>2025-07-07T17:33:00.772-05:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>rwUVhZScMRNo9pCWR87K6sxovm6+cuHWdYF8nrVBqKU=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>C=CO,L=Bogota D.C.,O=Andes SCD,OU=Division de certificacion entidad final,CN=CA ANDES SCD S.A. Clase II v3,1.2.840.113549.1.9.1=#1614696e666f40616e6465737363642e636f6d2e636f</ds:X509IssuerName><ds:X509SerialNumber>3019029838537815040</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Tal/4lPKqmaVLevfUVC5K7+tRzKXxE9MXsa33nYHyiE=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>C=CO,L=Bogota D.C.,O=Andes SCD,OU=Division de certificacion,CN=ROOT CA ANDES SCD S.A.,1.2.840.113549.1.9.1=#1614696e666f40616e6465737363642e636f6d2e636f</ds:X509IssuerName><ds:X509SerialNumber>4551210588358555143</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Cs7emRwtXWVYHJrqS9eXEXfUcFyJJBqFhDFOetHu8ts=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>C=CO,L=Bogota D.C.,O=Andes SCD,OU=Division de certificacion,CN=ROOT CA ANDES SCD S.A.,1.2.840.113549.1.9.1=#1614696e666f40616e6465737363642e636f6d2e636f</ds:X509IssuerName><ds:X509SerialNumber>3184328748892787122</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://facturaelectronica.dian.gov.co/politicadefirma/v2/politicadefirmav2.pdf</xades:Identifier><xades:Description>Política de firma para facturas electrónicas de la República de Colombia.</xades:Description></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>dMoMvtcG5aIzgYo0tIsSQeVJBDnUnfSOfBpxXrmor0Y=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier><xades:SignerRole><xades:ClaimedRoles><xades:ClaimedRole>supplier</xades:ClaimedRole></xades:ClaimedRoles></xades:SignerRole></xades:SignedSignatureProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></ext:ExtensionContent></ext:UBLExtension><ext:UBLExtension>
+<ext:ExtensionContent>
+<CustomTagGeneral>
+<Name>Responsable</Name>
+<Value>url www.minsalud.gov.co</Value>
+<Name>Tipo, identificador:año del acto administrativo</Name>
+<Value>Resolución 084:2020</Value>
+<Interoperabilidad>
+<Group schemeName="Sector Salud">
+<Collection schemeName="Usuario">
+<AdditionalInformation>
+<Name>CODIGO_PRESTADOR</Name>
+<Value>5400102294</Value>
+</AdditionalInformation>
+<AdditionalInformation>
+<Name>MODALIDAD_PAGO</Name>
+<Value schemeName="salud_modalidad_pago.gc" schemeID="04">Pago por evento.</Value>
+</AdditionalInformation>
+<AdditionalInformation>
+<Name>COBERTURA_PLAN_BENEFICIOS</Name>
+<Value schemeName="salud_cobertura.gc" schemeID="01">Plan de beneficios en salud financiado con UPC</Value>
+</AdditionalInformation>
+<AdditionalInformation>
+<Name>NUMERO_CONTRATO</Name>
+<Value>IBUGCU-1192 - S</Value>
+</AdditionalInformation>
+<AdditionalInformation>
+<Name>NUMERO_POLIZA</Name>
+<Value/>
+</AdditionalInformation>
+<AdditionalInformation>
+<Name>COPAGO</Name>
+<Value>0.00</Value>
+</AdditionalInformation>
+<AdditionalInformation>
+<Name>CUOTA_MODERADORA</Name>
+<Value>0.00</Value>
+</AdditionalInformation>
+<AdditionalInformation>
+<Name>CUOTA_RECUPERACION</Name>
+<Value>0.00</Value>
+</AdditionalInformation>
+<AdditionalInformation>
+<Name>PAGOS_COMPARTIDOS</Name>
+<Value>0.00</Value>
+</AdditionalInformation>
+</Collection>
+</Group>
+</Interoperabilidad>
+</CustomTagGeneral>
+</ext:ExtensionContent>
+</ext:UBLExtension>
+</ext:UBLExtensions>
+<cbc:UBLVersionID>UBL 2.1</cbc:UBLVersionID>
+<cbc:CustomizationID>SS-CUFE</cbc:CustomizationID>
+<cbc:ProfileID>DIAN 2.1: Factura Electrónica de Venta</cbc:ProfileID>
+<cbc:ProfileExecutionID>1</cbc:ProfileExecutionID>
+<cbc:ID>F80084</cbc:ID>
+<cbc:UUID schemeID="1" schemeName="CUFE-SHA384">c7f0e5d6c4eca778d928bff629785ae9d18fc78f564ad03f7aba4974a024f3dcfa71eaef4478bb3be32719de1edcaf1e</cbc:UUID>
+<cbc:IssueDate>2025-07-07</cbc:IssueDate>
+<cbc:IssueTime>17:33:00-05:00</cbc:IssueTime>
+<cbc:DueDate>2025-07-07</cbc:DueDate>
+<cbc:InvoiceTypeCode>01</cbc:InvoiceTypeCode>
+<cbc:Note>ATENCION PACIENTE 27788809 - JAIMES PARADA GEORGINA</cbc:Note>
+<cbc:DocumentCurrencyCode>COP</cbc:DocumentCurrencyCode>
+<cbc:LineCountNumeric>14</cbc:LineCountNumeric>
+<cac:InvoicePeriod>
+<cbc:StartDate>2025-05-06</cbc:StartDate>
+<cbc:EndDate>2025-05-28</cbc:EndDate>
+</cac:InvoicePeriod>
+<cac:AccountingSupplierParty>
+<cbc:AdditionalAccountID>1</cbc:AdditionalAccountID>
+<cac:Party>
+<cac:PartyName>
+<cbc:Name>IPS CLINICAL HOUSE S.A.S</cbc:Name>
+</cac:PartyName>
+<cac:PhysicalLocation>
+<cac:Address>
+<cbc:ID>54001</cbc:ID>
+<cbc:CityName>CUCUTA</cbc:CityName>
+<cbc:PostalZone/>
+<cbc:CountrySubentity>NORTE DE SANTANDER</cbc:CountrySubentity>
+<cbc:CountrySubentityCode>54</cbc:CountrySubentityCode>
+<cac:AddressLine>
+<cbc:Line>AV 1E 11 152 SEC QUINTA VELEZ</cbc:Line>
+</cac:AddressLine>
+<cac:Country>
+<cbc:IdentificationCode>CO</cbc:IdentificationCode>
+<cbc:Name languageID="es">Colombia</cbc:Name>
+</cac:Country>
+</cac:Address>
+</cac:PhysicalLocation>
+<cac:PartyTaxScheme>
+<cbc:RegistrationName>IPS CLINICAL HOUSE S.A.S</cbc:RegistrationName>
+<cbc:CompanyID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeName="31" schemeID="8">900752620</cbc:CompanyID>
+<cbc:TaxLevelCode listName="48">R-99-PN</cbc:TaxLevelCode>
+<cac:RegistrationAddress>
+<cbc:ID>54001</cbc:ID>
+<cbc:CityName>CUCUTA</cbc:CityName>
+<cbc:PostalZone/>
+<cbc:CountrySubentity>NORTE DE SANTANDER</cbc:CountrySubentity>
+<cbc:CountrySubentityCode>54</cbc:CountrySubentityCode>
+<cac:AddressLine>
+<cbc:Line>AV 1E 11 152 SEC QUINTA VELEZ</cbc:Line>
+</cac:AddressLine>
+<cac:Country>
+<cbc:IdentificationCode>CO</cbc:IdentificationCode>
+<cbc:Name languageID="es">Colombia</cbc:Name>
+</cac:Country>
+</cac:RegistrationAddress>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:PartyTaxScheme>
+<cac:PartyLegalEntity>
+<cbc:RegistrationName>IPS CLINICAL HOUSE S.A.S</cbc:RegistrationName>
+<cbc:CompanyID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeName="31" schemeID="8">900752620</cbc:CompanyID>
+<cac:CorporateRegistrationScheme>
+<cbc:ID>F</cbc:ID>
+</cac:CorporateRegistrationScheme>
+</cac:PartyLegalEntity>
+<cac:Contact>
+<cbc:Telephone>3168343174</cbc:Telephone>
+<cbc:ElectronicMail>coordinacionsistemas@clinicalhouse.co</cbc:ElectronicMail>
+</cac:Contact>
+</cac:Party>
+</cac:AccountingSupplierParty>
+<cac:AccountingCustomerParty>
+<cbc:AdditionalAccountID>1</cbc:AdditionalAccountID>
+<cac:Party>
+<cac:PartyIdentification>
+<cbc:ID schemeAgencyID="195" schemeName="31" schemeID="6">800251440</cbc:ID>
+</cac:PartyIdentification>
+<cac:PartyName>
+<cbc:Name>ENTIDAD PROMOTORA DE SALUD SANITAS S.A.S. - EN INTERVENCION BAJO LA MEDIDA DE TOMA DE POSESION - S</cbc:Name>
+</cac:PartyName>
+<cac:PhysicalLocation>
+<cac:Address>
+<cbc:ID>11001</cbc:ID>
+<cbc:CityName>BOGOTA D.C.</cbc:CityName>
+<cbc:PostalZone/>
+<cbc:CountrySubentity>CUNDINAMARCA</cbc:CountrySubentity>
+<cbc:CountrySubentityCode>11</cbc:CountrySubentityCode>
+<cac:AddressLine>
+<cbc:Line>Calle 100 No. 11B – 67</cbc:Line>
+</cac:AddressLine>
+<cac:Country>
+<cbc:IdentificationCode>CO</cbc:IdentificationCode>
+<cbc:Name languageID="es">Colombia</cbc:Name>
+</cac:Country>
+</cac:Address>
+</cac:PhysicalLocation>
+<cac:PartyTaxScheme>
+<cbc:RegistrationName>ENTIDAD PROMOTORA DE SALUD SANITAS S.A.S. - EN INTERVENCION BAJO LA MEDIDA DE TOMA DE POSESION - S</cbc:RegistrationName>
+<cbc:CompanyID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeName="31" schemeID="6">800251440</cbc:CompanyID>
+<cbc:TaxLevelCode listName="48">O-13;O-15;O-23</cbc:TaxLevelCode>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:PartyTaxScheme>
+<cac:PartyLegalEntity>
+<cbc:RegistrationName>ENTIDAD PROMOTORA DE SALUD SANITAS S.A.S. - EN INTERVENCION BAJO LA MEDIDA DE TOMA DE POSESION - S</cbc:RegistrationName>
+<cbc:CompanyID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeName="31" schemeID="6">800251440</cbc:CompanyID>
+</cac:PartyLegalEntity>
+<cac:Contact>
+<cbc:Telephone>6466060</cbc:Telephone>
+<cbc:ElectronicMail>recepcionfecm@fe.epssanitas.com</cbc:ElectronicMail>
+</cac:Contact>
+</cac:Party>
+</cac:AccountingCustomerParty>
+<cac:Delivery>
+<cbc:ActualDeliveryDate>2025-07-07</cbc:ActualDeliveryDate>
+</cac:Delivery>
+<cac:PaymentMeans>
+<cbc:ID>2</cbc:ID>
+<cbc:PaymentMeansCode>1</cbc:PaymentMeansCode>
+<cbc:PaymentDueDate>2025-07-07</cbc:PaymentDueDate>
+<cbc:PaymentID>CREDITO</cbc:PaymentID>
+</cac:PaymentMeans>
+<cac:TaxTotal>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cac:TaxSubtotal>
+<cbc:TaxableAmount currencyID="COP">238000.00</cbc:TaxableAmount>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cac:TaxCategory>
+<cbc:Percent>0.00</cbc:Percent>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:TaxCategory>
+</cac:TaxSubtotal>
+</cac:TaxTotal>
+<cac:LegalMonetaryTotal>
+<cbc:LineExtensionAmount currencyID="COP">238000.00</cbc:LineExtensionAmount>
+<cbc:TaxExclusiveAmount currencyID="COP">238000.00</cbc:TaxExclusiveAmount>
+<cbc:TaxInclusiveAmount currencyID="COP">238000.00</cbc:TaxInclusiveAmount>
+<cbc:PayableAmount currencyID="COP">238000.00</cbc:PayableAmount>
+</cac:LegalMonetaryTotal>
+<cac:InvoiceLine>
+<cbc:ID>1</cbc:ID>
+<cbc:Note>TERAPIA FISICA INTEGRAL</cbc:Note>
+<cbc:InvoicedQuantity unitCode="94">1.000000</cbc:InvoicedQuantity>
+<cbc:LineExtensionAmount currencyID="COP">17000.00</cbc:LineExtensionAmount>
+<cbc:FreeOfChargeIndicator>false</cbc:FreeOfChargeIndicator>
+<cac:TaxTotal>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cbc:RoundingAmount currencyID="COP">0.00</cbc:RoundingAmount>
+<cac:TaxSubtotal>
+<cbc:TaxableAmount currencyID="COP">17000.00</cbc:TaxableAmount>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cac:TaxCategory>
+<cbc:Percent>0.00</cbc:Percent>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:TaxCategory>
+</cac:TaxSubtotal>
+</cac:TaxTotal>
+<cac:Item>
+<cbc:Description>TERAPIA FISICA INTEGRAL</cbc:Description>
+<cac:SellersItemIdentification>
+<cbc:ID>931001</cbc:ID>
+</cac:SellersItemIdentification>
+<cac:StandardItemIdentification>
+<cbc:ID schemeID="999" schemeName="Estándar de adopción del contribuyente">931001</cbc:ID>
+</cac:StandardItemIdentification>
+</cac:Item>
+<cac:Price>
+<cbc:PriceAmount currencyID="COP">17000.00</cbc:PriceAmount>
+<cbc:BaseQuantity unitCode="94">1.0000</cbc:BaseQuantity>
+</cac:Price>
+</cac:InvoiceLine>
+<cac:InvoiceLine>
+<cbc:ID>2</cbc:ID>
+<cbc:Note>TERAPIA FISICA INTEGRAL</cbc:Note>
+<cbc:InvoicedQuantity unitCode="94">1.000000</cbc:InvoicedQuantity>
+<cbc:LineExtensionAmount currencyID="COP">17000.00</cbc:LineExtensionAmount>
+<cbc:FreeOfChargeIndicator>false</cbc:FreeOfChargeIndicator>
+<cac:TaxTotal>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cbc:RoundingAmount currencyID="COP">0.00</cbc:RoundingAmount>
+<cac:TaxSubtotal>
+<cbc:TaxableAmount currencyID="COP">17000.00</cbc:TaxableAmount>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cac:TaxCategory>
+<cbc:Percent>0.00</cbc:Percent>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:TaxCategory>
+</cac:TaxSubtotal>
+</cac:TaxTotal>
+<cac:Item>
+<cbc:Description>TERAPIA FISICA INTEGRAL</cbc:Description>
+<cac:SellersItemIdentification>
+<cbc:ID>931001</cbc:ID>
+</cac:SellersItemIdentification>
+<cac:StandardItemIdentification>
+<cbc:ID schemeID="999" schemeName="Estándar de adopción del contribuyente">931001</cbc:ID>
+</cac:StandardItemIdentification>
+</cac:Item>
+<cac:Price>
+<cbc:PriceAmount currencyID="COP">17000.00</cbc:PriceAmount>
+<cbc:BaseQuantity unitCode="94">1.0000</cbc:BaseQuantity>
+</cac:Price>
+</cac:InvoiceLine>
+<cac:InvoiceLine>
+<cbc:ID>3</cbc:ID>
+<cbc:Note>TERAPIA FISICA INTEGRAL</cbc:Note>
+<cbc:InvoicedQuantity unitCode="94">1.000000</cbc:InvoicedQuantity>
+<cbc:LineExtensionAmount currencyID="COP">17000.00</cbc:LineExtensionAmount>
+<cbc:FreeOfChargeIndicator>false</cbc:FreeOfChargeIndicator>
+<cac:TaxTotal>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cbc:RoundingAmount currencyID="COP">0.00</cbc:RoundingAmount>
+<cac:TaxSubtotal>
+<cbc:TaxableAmount currencyID="COP">17000.00</cbc:TaxableAmount>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cac:TaxCategory>
+<cbc:Percent>0.00</cbc:Percent>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:TaxCategory>
+</cac:TaxSubtotal>
+</cac:TaxTotal>
+<cac:Item>
+<cbc:Description>TERAPIA FISICA INTEGRAL</cbc:Description>
+<cac:SellersItemIdentification>
+<cbc:ID>931001</cbc:ID>
+</cac:SellersItemIdentification>
+<cac:StandardItemIdentification>
+<cbc:ID schemeID="999" schemeName="Estándar de adopción del contribuyente">931001</cbc:ID>
+</cac:StandardItemIdentification>
+</cac:Item>
+<cac:Price>
+<cbc:PriceAmount currencyID="COP">17000.00</cbc:PriceAmount>
+<cbc:BaseQuantity unitCode="94">1.0000</cbc:BaseQuantity>
+</cac:Price>
+</cac:InvoiceLine>
+<cac:InvoiceLine>
+<cbc:ID>4</cbc:ID>
+<cbc:Note>TERAPIA FISICA INTEGRAL</cbc:Note>
+<cbc:InvoicedQuantity unitCode="94">1.000000</cbc:InvoicedQuantity>
+<cbc:LineExtensionAmount currencyID="COP">17000.00</cbc:LineExtensionAmount>
+<cbc:FreeOfChargeIndicator>false</cbc:FreeOfChargeIndicator>
+<cac:TaxTotal>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cbc:RoundingAmount currencyID="COP">0.00</cbc:RoundingAmount>
+<cac:TaxSubtotal>
+<cbc:TaxableAmount currencyID="COP">17000.00</cbc:TaxableAmount>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cac:TaxCategory>
+<cbc:Percent>0.00</cbc:Percent>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:TaxCategory>
+</cac:TaxSubtotal>
+</cac:TaxTotal>
+<cac:Item>
+<cbc:Description>TERAPIA FISICA INTEGRAL</cbc:Description>
+<cac:SellersItemIdentification>
+<cbc:ID>931001</cbc:ID>
+</cac:SellersItemIdentification>
+<cac:StandardItemIdentification>
+<cbc:ID schemeID="999" schemeName="Estándar de adopción del contribuyente">931001</cbc:ID>
+</cac:StandardItemIdentification>
+</cac:Item>
+<cac:Price>
+<cbc:PriceAmount currencyID="COP">17000.00</cbc:PriceAmount>
+<cbc:BaseQuantity unitCode="94">1.0000</cbc:BaseQuantity>
+</cac:Price>
+</cac:InvoiceLine>
+<cac:InvoiceLine>
+<cbc:ID>5</cbc:ID>
+<cbc:Note>TERAPIA FISICA INTEGRAL</cbc:Note>
+<cbc:InvoicedQuantity unitCode="94">1.000000</cbc:InvoicedQuantity>
+<cbc:LineExtensionAmount currencyID="COP">17000.00</cbc:LineExtensionAmount>
+<cbc:FreeOfChargeIndicator>false</cbc:FreeOfChargeIndicator>
+<cac:TaxTotal>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cbc:RoundingAmount currencyID="COP">0.00</cbc:RoundingAmount>
+<cac:TaxSubtotal>
+<cbc:TaxableAmount currencyID="COP">17000.00</cbc:TaxableAmount>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cac:TaxCategory>
+<cbc:Percent>0.00</cbc:Percent>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:TaxCategory>
+</cac:TaxSubtotal>
+</cac:TaxTotal>
+<cac:Item>
+<cbc:Description>TERAPIA FISICA INTEGRAL</cbc:Description>
+<cac:SellersItemIdentification>
+<cbc:ID>931001</cbc:ID>
+</cac:SellersItemIdentification>
+<cac:StandardItemIdentification>
+<cbc:ID schemeID="999" schemeName="Estándar de adopción del contribuyente">931001</cbc:ID>
+</cac:StandardItemIdentification>
+</cac:Item>
+<cac:Price>
+<cbc:PriceAmount currencyID="COP">17000.00</cbc:PriceAmount>
+<cbc:BaseQuantity unitCode="94">1.0000</cbc:BaseQuantity>
+</cac:Price>
+</cac:InvoiceLine>
+<cac:InvoiceLine>
+<cbc:ID>6</cbc:ID>
+<cbc:Note>TERAPIA FISICA INTEGRAL</cbc:Note>
+<cbc:InvoicedQuantity unitCode="94">1.000000</cbc:InvoicedQuantity>
+<cbc:LineExtensionAmount currencyID="COP">17000.00</cbc:LineExtensionAmount>
+<cbc:FreeOfChargeIndicator>false</cbc:FreeOfChargeIndicator>
+<cac:TaxTotal>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cbc:RoundingAmount currencyID="COP">0.00</cbc:RoundingAmount>
+<cac:TaxSubtotal>
+<cbc:TaxableAmount currencyID="COP">17000.00</cbc:TaxableAmount>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cac:TaxCategory>
+<cbc:Percent>0.00</cbc:Percent>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:TaxCategory>
+</cac:TaxSubtotal>
+</cac:TaxTotal>
+<cac:Item>
+<cbc:Description>TERAPIA FISICA INTEGRAL</cbc:Description>
+<cac:SellersItemIdentification>
+<cbc:ID>931001</cbc:ID>
+</cac:SellersItemIdentification>
+<cac:StandardItemIdentification>
+<cbc:ID schemeID="999" schemeName="Estándar de adopción del contribuyente">931001</cbc:ID>
+</cac:StandardItemIdentification>
+</cac:Item>
+<cac:Price>
+<cbc:PriceAmount currencyID="COP">17000.00</cbc:PriceAmount>
+<cbc:BaseQuantity unitCode="94">1.0000</cbc:BaseQuantity>
+</cac:Price>
+</cac:InvoiceLine>
+<cac:InvoiceLine>
+<cbc:ID>7</cbc:ID>
+<cbc:Note>TERAPIA FISICA INTEGRAL</cbc:Note>
+<cbc:InvoicedQuantity unitCode="94">1.000000</cbc:InvoicedQuantity>
+<cbc:LineExtensionAmount currencyID="COP">17000.00</cbc:LineExtensionAmount>
+<cbc:FreeOfChargeIndicator>false</cbc:FreeOfChargeIndicator>
+<cac:TaxTotal>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cbc:RoundingAmount currencyID="COP">0.00</cbc:RoundingAmount>
+<cac:TaxSubtotal>
+<cbc:TaxableAmount currencyID="COP">17000.00</cbc:TaxableAmount>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cac:TaxCategory>
+<cbc:Percent>0.00</cbc:Percent>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:TaxCategory>
+</cac:TaxSubtotal>
+</cac:TaxTotal>
+<cac:Item>
+<cbc:Description>TERAPIA FISICA INTEGRAL</cbc:Description>
+<cac:SellersItemIdentification>
+<cbc:ID>931001</cbc:ID>
+</cac:SellersItemIdentification>
+<cac:StandardItemIdentification>
+<cbc:ID schemeID="999" schemeName="Estándar de adopción del contribuyente">931001</cbc:ID>
+</cac:StandardItemIdentification>
+</cac:Item>
+<cac:Price>
+<cbc:PriceAmount currencyID="COP">17000.00</cbc:PriceAmount>
+<cbc:BaseQuantity unitCode="94">1.0000</cbc:BaseQuantity>
+</cac:Price>
+</cac:InvoiceLine>
+<cac:InvoiceLine>
+<cbc:ID>8</cbc:ID>
+<cbc:Note>TERAPIA FISICA INTEGRAL</cbc:Note>
+<cbc:InvoicedQuantity unitCode="94">1.000000</cbc:InvoicedQuantity>
+<cbc:LineExtensionAmount currencyID="COP">17000.00</cbc:LineExtensionAmount>
+<cbc:FreeOfChargeIndicator>false</cbc:FreeOfChargeIndicator>
+<cac:TaxTotal>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cbc:RoundingAmount currencyID="COP">0.00</cbc:RoundingAmount>
+<cac:TaxSubtotal>
+<cbc:TaxableAmount currencyID="COP">17000.00</cbc:TaxableAmount>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cac:TaxCategory>
+<cbc:Percent>0.00</cbc:Percent>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:TaxCategory>
+</cac:TaxSubtotal>
+</cac:TaxTotal>
+<cac:Item>
+<cbc:Description>TERAPIA FISICA INTEGRAL</cbc:Description>
+<cac:SellersItemIdentification>
+<cbc:ID>931001</cbc:ID>
+</cac:SellersItemIdentification>
+<cac:StandardItemIdentification>
+<cbc:ID schemeID="999" schemeName="Estándar de adopción del contribuyente">931001</cbc:ID>
+</cac:StandardItemIdentification>
+</cac:Item>
+<cac:Price>
+<cbc:PriceAmount currencyID="COP">17000.00</cbc:PriceAmount>
+<cbc:BaseQuantity unitCode="94">1.0000</cbc:BaseQuantity>
+</cac:Price>
+</cac:InvoiceLine>
+<cac:InvoiceLine>
+<cbc:ID>9</cbc:ID>
+<cbc:Note>TERAPIA FISICA INTEGRAL</cbc:Note>
+<cbc:InvoicedQuantity unitCode="94">1.000000</cbc:InvoicedQuantity>
+<cbc:LineExtensionAmount currencyID="COP">17000.00</cbc:LineExtensionAmount>
+<cbc:FreeOfChargeIndicator>false</cbc:FreeOfChargeIndicator>
+<cac:TaxTotal>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cbc:RoundingAmount currencyID="COP">0.00</cbc:RoundingAmount>
+<cac:TaxSubtotal>
+<cbc:TaxableAmount currencyID="COP">17000.00</cbc:TaxableAmount>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cac:TaxCategory>
+<cbc:Percent>0.00</cbc:Percent>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:TaxCategory>
+</cac:TaxSubtotal>
+</cac:TaxTotal>
+<cac:Item>
+<cbc:Description>TERAPIA FISICA INTEGRAL</cbc:Description>
+<cac:SellersItemIdentification>
+<cbc:ID>931001</cbc:ID>
+</cac:SellersItemIdentification>
+<cac:StandardItemIdentification>
+<cbc:ID schemeID="999" schemeName="Estándar de adopción del contribuyente">931001</cbc:ID>
+</cac:StandardItemIdentification>
+</cac:Item>
+<cac:Price>
+<cbc:PriceAmount currencyID="COP">17000.00</cbc:PriceAmount>
+<cbc:BaseQuantity unitCode="94">1.0000</cbc:BaseQuantity>
+</cac:Price>
+</cac:InvoiceLine>
+<cac:InvoiceLine>
+<cbc:ID>10</cbc:ID>
+<cbc:Note>TERAPIA FISICA INTEGRAL</cbc:Note>
+<cbc:InvoicedQuantity unitCode="94">1.000000</cbc:InvoicedQuantity>
+<cbc:LineExtensionAmount currencyID="COP">17000.00</cbc:LineExtensionAmount>
+<cbc:FreeOfChargeIndicator>false</cbc:FreeOfChargeIndicator>
+<cac:TaxTotal>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cbc:RoundingAmount currencyID="COP">0.00</cbc:RoundingAmount>
+<cac:TaxSubtotal>
+<cbc:TaxableAmount currencyID="COP">17000.00</cbc:TaxableAmount>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cac:TaxCategory>
+<cbc:Percent>0.00</cbc:Percent>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:TaxCategory>
+</cac:TaxSubtotal>
+</cac:TaxTotal>
+<cac:Item>
+<cbc:Description>TERAPIA FISICA INTEGRAL</cbc:Description>
+<cac:SellersItemIdentification>
+<cbc:ID>931001</cbc:ID>
+</cac:SellersItemIdentification>
+<cac:StandardItemIdentification>
+<cbc:ID schemeID="999" schemeName="Estándar de adopción del contribuyente">931001</cbc:ID>
+</cac:StandardItemIdentification>
+</cac:Item>
+<cac:Price>
+<cbc:PriceAmount currencyID="COP">17000.00</cbc:PriceAmount>
+<cbc:BaseQuantity unitCode="94">1.0000</cbc:BaseQuantity>
+</cac:Price>
+</cac:InvoiceLine>
+<cac:InvoiceLine>
+<cbc:ID>11</cbc:ID>
+<cbc:Note>TERAPIA FISICA INTEGRAL</cbc:Note>
+<cbc:InvoicedQuantity unitCode="94">1.000000</cbc:InvoicedQuantity>
+<cbc:LineExtensionAmount currencyID="COP">17000.00</cbc:LineExtensionAmount>
+<cbc:FreeOfChargeIndicator>false</cbc:FreeOfChargeIndicator>
+<cac:TaxTotal>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cbc:RoundingAmount currencyID="COP">0.00</cbc:RoundingAmount>
+<cac:TaxSubtotal>
+<cbc:TaxableAmount currencyID="COP">17000.00</cbc:TaxableAmount>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cac:TaxCategory>
+<cbc:Percent>0.00</cbc:Percent>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:TaxCategory>
+</cac:TaxSubtotal>
+</cac:TaxTotal>
+<cac:Item>
+<cbc:Description>TERAPIA FISICA INTEGRAL</cbc:Description>
+<cac:SellersItemIdentification>
+<cbc:ID>931001</cbc:ID>
+</cac:SellersItemIdentification>
+<cac:StandardItemIdentification>
+<cbc:ID schemeID="999" schemeName="Estándar de adopción del contribuyente">931001</cbc:ID>
+</cac:StandardItemIdentification>
+</cac:Item>
+<cac:Price>
+<cbc:PriceAmount currencyID="COP">17000.00</cbc:PriceAmount>
+<cbc:BaseQuantity unitCode="94">1.0000</cbc:BaseQuantity>
+</cac:Price>
+</cac:InvoiceLine>
+<cac:InvoiceLine>
+<cbc:ID>12</cbc:ID>
+<cbc:Note>TERAPIA FISICA INTEGRAL</cbc:Note>
+<cbc:InvoicedQuantity unitCode="94">1.000000</cbc:InvoicedQuantity>
+<cbc:LineExtensionAmount currencyID="COP">17000.00</cbc:LineExtensionAmount>
+<cbc:FreeOfChargeIndicator>false</cbc:FreeOfChargeIndicator>
+<cac:TaxTotal>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cbc:RoundingAmount currencyID="COP">0.00</cbc:RoundingAmount>
+<cac:TaxSubtotal>
+<cbc:TaxableAmount currencyID="COP">17000.00</cbc:TaxableAmount>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cac:TaxCategory>
+<cbc:Percent>0.00</cbc:Percent>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:TaxCategory>
+</cac:TaxSubtotal>
+</cac:TaxTotal>
+<cac:Item>
+<cbc:Description>TERAPIA FISICA INTEGRAL</cbc:Description>
+<cac:SellersItemIdentification>
+<cbc:ID>931001</cbc:ID>
+</cac:SellersItemIdentification>
+<cac:StandardItemIdentification>
+<cbc:ID schemeID="999" schemeName="Estándar de adopción del contribuyente">931001</cbc:ID>
+</cac:StandardItemIdentification>
+</cac:Item>
+<cac:Price>
+<cbc:PriceAmount currencyID="COP">17000.00</cbc:PriceAmount>
+<cbc:BaseQuantity unitCode="94">1.0000</cbc:BaseQuantity>
+</cac:Price>
+</cac:InvoiceLine>
+<cac:InvoiceLine>
+<cbc:ID>13</cbc:ID>
+<cbc:Note>TERAPIA FISICA INTEGRAL</cbc:Note>
+<cbc:InvoicedQuantity unitCode="94">1.000000</cbc:InvoicedQuantity>
+<cbc:LineExtensionAmount currencyID="COP">17000.00</cbc:LineExtensionAmount>
+<cbc:FreeOfChargeIndicator>false</cbc:FreeOfChargeIndicator>
+<cac:TaxTotal>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cbc:RoundingAmount currencyID="COP">0.00</cbc:RoundingAmount>
+<cac:TaxSubtotal>
+<cbc:TaxableAmount currencyID="COP">17000.00</cbc:TaxableAmount>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cac:TaxCategory>
+<cbc:Percent>0.00</cbc:Percent>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:TaxCategory>
+</cac:TaxSubtotal>
+</cac:TaxTotal>
+<cac:Item>
+<cbc:Description>TERAPIA FISICA INTEGRAL</cbc:Description>
+<cac:SellersItemIdentification>
+<cbc:ID>931001</cbc:ID>
+</cac:SellersItemIdentification>
+<cac:StandardItemIdentification>
+<cbc:ID schemeID="999" schemeName="Estándar de adopción del contribuyente">931001</cbc:ID>
+</cac:StandardItemIdentification>
+</cac:Item>
+<cac:Price>
+<cbc:PriceAmount currencyID="COP">17000.00</cbc:PriceAmount>
+<cbc:BaseQuantity unitCode="94">1.0000</cbc:BaseQuantity>
+</cac:Price>
+</cac:InvoiceLine>
+<cac:InvoiceLine>
+<cbc:ID>14</cbc:ID>
+<cbc:Note>TERAPIA FISICA INTEGRAL</cbc:Note>
+<cbc:InvoicedQuantity unitCode="94">1.000000</cbc:InvoicedQuantity>
+<cbc:LineExtensionAmount currencyID="COP">17000.00</cbc:LineExtensionAmount>
+<cbc:FreeOfChargeIndicator>false</cbc:FreeOfChargeIndicator>
+<cac:TaxTotal>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cbc:RoundingAmount currencyID="COP">0.00</cbc:RoundingAmount>
+<cac:TaxSubtotal>
+<cbc:TaxableAmount currencyID="COP">17000.00</cbc:TaxableAmount>
+<cbc:TaxAmount currencyID="COP">0.00</cbc:TaxAmount>
+<cac:TaxCategory>
+<cbc:Percent>0.00</cbc:Percent>
+<cac:TaxScheme>
+<cbc:ID>01</cbc:ID>
+<cbc:Name>IVA</cbc:Name>
+</cac:TaxScheme>
+</cac:TaxCategory>
+</cac:TaxSubtotal>
+</cac:TaxTotal>
+<cac:Item>
+<cbc:Description>TERAPIA FISICA INTEGRAL</cbc:Description>
+<cac:SellersItemIdentification>
+<cbc:ID>931001</cbc:ID>
+</cac:SellersItemIdentification>
+<cac:StandardItemIdentification>
+<cbc:ID schemeID="999" schemeName="Estándar de adopción del contribuyente">931001</cbc:ID>
+</cac:StandardItemIdentification>
+</cac:Item>
+<cac:Price>
+<cbc:PriceAmount currencyID="COP">17000.00</cbc:PriceAmount>
+<cbc:BaseQuantity unitCode="94">1.0000</cbc:BaseQuantity>
+</cac:Price>
+</cac:InvoiceLine>
+</Invoice>
+]]></cbc:Description>
+</cac:ExternalReference>
+</cac:Attachment>
+<cac:ParentDocumentLineReference>
+<cbc:LineID>1</cbc:LineID>
+<cac:DocumentReference>
+<cbc:ID>F80084</cbc:ID>
+<cbc:UUID schemeName="CUFE-SHA384">c7f0e5d6c4eca778d928bff629785ae9d18fc78f564ad03f7aba4974a024f3dcfa71eaef4478bb3be32719de1edcaf1e</cbc:UUID>
+<cbc:IssueDate>2025-07-07</cbc:IssueDate>
+<cbc:DocumentType>ApplicationResponse</cbc:DocumentType>
+<cac:Attachment>
+<cac:ExternalReference>
+<cbc:MimeCode>text/xml</cbc:MimeCode>
+<cbc:EncodingCode>UTF-8</cbc:EncodingCode>
+<cbc:Description><![CDATA[<?xml version="1.0" encoding="utf-8" standalone="no"?><ApplicationResponse xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:sts="dian:gov:co:facturaelectronica:Structures-2-1" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns="urn:oasis:names:specification:ubl:schema:xsd:ApplicationResponse-2">
+  <ext:UBLExtensions>
+    <ext:UBLExtension>
+      <ext:ExtensionContent>
+        <sts:DianExtensions>
+          <sts:InvoiceSource>
+            <cbc:IdentificationCode listAgencyID="6" listAgencyName="United Nations Economic Commission for Europe" listSchemeURI="urn:oasis:names:specification:ubl:codelist:gc:CountryIdentificationCode-2.1">CO</cbc:IdentificationCode>
+          </sts:InvoiceSource>
+          <sts:SoftwareProvider>
+            <sts:ProviderID schemeID="4" schemeName="31" schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">800197268</sts:ProviderID>
+            <sts:SoftwareID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">...</sts:SoftwareID>
+          </sts:SoftwareProvider>
+          <sts:SoftwareSecurityCode schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">...</sts:SoftwareSecurityCode>
+          <sts:AuthorizationProvider>
+            <sts:AuthorizationProviderID schemeID="4" schemeName="31" schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">800197268</sts:AuthorizationProviderID>
+          </sts:AuthorizationProvider>
+        </sts:DianExtensions>
+      </ext:ExtensionContent>
+    </ext:UBLExtension>
+    <ext:UBLExtension>
+      <ext:ExtensionContent><ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="Signature-21cbdf90-d632-4b82-ae98-2d0b5a54a110"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" /><ds:Reference Id="Reference-1d61c038-f873-48ec-a5e5-af4b87bf6359" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>KQb5EFdZ1rg8D9OerTGSnUgbOld31vs82A7vynuSA/Y=</ds:DigestValue></ds:Reference><ds:Reference Id="ReferenceKeyInfo" URI="#Signature-21cbdf90-d632-4b82-ae98-2d0b5a54a110-KeyInfo"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>yFsF5XMCCGbJY51pq1QP1+qEkcIinYGirz4/iGZvwkM=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xmldsig-Signature-21cbdf90-d632-4b82-ae98-2d0b5a54a110-signedprops"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>kgwy+x+uFsyasFrx/vO1ogBYXD2T8ReOZrxC/d5xOrE=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-21cbdf90-d632-4b82-ae98-2d0b5a54a110">EfnGX8Fg82F2dR3gHXEFMiVqF02hOZs5vNhKNTkdXme1lWPOThu1CzrB4/zBZDZVhCRVRY1bnubC1/1VJbFlqPgdxRr4LXuDnJjeLniT3JBFJb8oFfCS0o71tx5LDiejVdOSq8PJXaHG47mH7hNwpIEE0YxTMhFQhJO3d9/W97WVZEvBAnRmLxeLTRMJKB8Ehv9S0nK9Bh+sK6ga2E4SlfRkkd8MKE+bz/HDuERubzKN4HKZ9KKUWHmNww9B0a8I0uzoPVcC4T8v51y8O/wlzWN7l3nI6avc4pe15QrebLJ/ecnkyrO8fpNYMbRF0TPVmCUTqVkKsfK+cD+4jVc7Sw==</ds:SignatureValue><ds:KeyInfo Id="Signature-21cbdf90-d632-4b82-ae98-2d0b5a54a110-KeyInfo"><ds:X509Data><ds:X509Certificate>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</ds:X509Certificate></ds:X509Data><ds:KeyValue><ds:RSAKeyValue><ds:Modulus>tWs5fz5itJqoQso9/1bjGCG5QmXB+fap4mQmdIE5NDUV+swjUcz7Na0gcTIAOxejr9XPybN1dbyZlI871J2sB67VUSJ9Mt+kF0n6w25sr1gGqEp36RCHCprqmpJPwWitLLrflpp+xNnu2BPOpO365RjjaPqnX7uu3uOEFxzJZqyLu7bGuB9Ob/pQww1KlHbQ8ThHMzRQ/aHIR1DU0NRo9D3Z7u/IyTvbpBrRXy6UWqrlHyS/uDzct2RZvUH6hwt1TlZWRJp6oa0IwcewJ1cRRvuzBwXO/FtQTvkv10x1sjhi906JMqUZivilIpo72H/7i4uhjF0Jwo8iwLSTYH1/Bw==</ds:Modulus><ds:Exponent>AQAB</ds:Exponent></ds:RSAKeyValue></ds:KeyValue></ds:KeyInfo><ds:Object Id="XadesObjectId-0e47ce00-df6a-4b13-a996-5701722ef5da"><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Id="QualifyingProperties-daa5ce0e-d626-4961-ba2e-10007d01683d" Target="#Signature-21cbdf90-d632-4b82-ae98-2d0b5a54a110"><xades:SignedProperties Id="xmldsig-Signature-21cbdf90-d632-4b82-ae98-2d0b5a54a110-signedprops"><xades:SignedSignatureProperties><xades:SigningTime>2025-07-07T17:34:01+00:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>BJbBGalZ6U+wEJrRUD69hteZS82kztgHYNSMJsw4P5I=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>C=CO, L=Bogota D.C., O=GSE, OU=PKI, CN=Autoridad Subordinada 01 GSE, E=info@gse.com.co</ds:X509IssuerName><ds:X509SerialNumber>198088280759436681347400</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://facturaelectronica.dian.gov.co/politicadefirma/v2/politicadefirmav2.pdf</xades:Identifier><xades:Description /></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>dMoMvtcG5aIzgYo0tIsSQeVJBDnUnfSOfBpxXrmor0Y=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier><xades:SignerRole><xades:ClaimedRoles><xades:ClaimedRole>supplier</xades:ClaimedRole></xades:ClaimedRoles></xades:SignerRole></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#Reference-1d61c038-f873-48ec-a5e5-af4b87bf6359"><xades:MimeType>text/xml</xades:MimeType><xades:Encoding>UTF-8</xades:Encoding></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></ext:ExtensionContent>
+    </ext:UBLExtension>
+  </ext:UBLExtensions>
+  <cbc:UBLVersionID>UBL 2.1</cbc:UBLVersionID>
+  <cbc:CustomizationID>1</cbc:CustomizationID>
+  <cbc:ProfileID>DIAN 2.1</cbc:ProfileID>
+  <cbc:ProfileExecutionID>1</cbc:ProfileExecutionID>
+  <cbc:ID>23283472</cbc:ID>
+  <cbc:UUID schemeName="CUDE-SHA384">d48691276355b6c29a03fac54ad6cc1543ffe3f245e3b8f2eb2dba53317a0d07434754fc3bd5a6d803e2b653d2f08e4f</cbc:UUID>
+  <cbc:IssueDate>2025-07-07</cbc:IssueDate>
+  <cbc:IssueTime>17:34:01-05:00</cbc:IssueTime>
+  <cac:SenderParty>
+    <cac:PartyTaxScheme>
+      <cbc:RegistrationName>Unidad Especial Dirección de Impuestos y Aduanas Nacionales</cbc:RegistrationName>
+      <cbc:CompanyID schemeID="4" schemeName="31">800197268</cbc:CompanyID>
+      <cac:TaxScheme>
+        <cbc:ID>01</cbc:ID>
+        <cbc:Name>IVA</cbc:Name>
+      </cac:TaxScheme>
+    </cac:PartyTaxScheme>
+  </cac:SenderParty>
+  <cac:ReceiverParty>
+    <cac:PartyTaxScheme>
+      <cbc:RegistrationName>IPS CLINICAL HOUSE S.A.S</cbc:RegistrationName>
+      <cbc:CompanyID schemeID="8" schemeName="31">900752620</cbc:CompanyID>
+      <cac:TaxScheme>
+        <cbc:ID>01</cbc:ID>
+        <cbc:Name>IVA</cbc:Name>
+      </cac:TaxScheme>
+    </cac:PartyTaxScheme>
+  </cac:ReceiverParty>
+  <cac:DocumentResponse>
+    <cac:Response>
+      <cbc:ResponseCode>02</cbc:ResponseCode>
+      <cbc:Description>Documento validado por la DIAN</cbc:Description>
+    </cac:Response>
+    <cac:DocumentReference>
+      <cbc:ID>F80084</cbc:ID>
+      <cbc:UUID schemeName="CUFE-SHA384">c7f0e5d6c4eca778d928bff629785ae9d18fc78f564ad03f7aba4974a024f3dcfa71eaef4478bb3be32719de1edcaf1e</cbc:UUID>
+    </cac:DocumentReference>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>1</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>0000</cbc:ResponseCode>
+        <cbc:Description>0</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>2</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>FAK57</cbc:ResponseCode>
+        <cbc:Description>Estructura de código no valida</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>3</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>FAJ74</cbc:ResponseCode>
+        <cbc:Description>Estructura código no valida</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>4</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>FAJ73</cbc:ResponseCode>
+        <cbc:Description>Estructura código no valida</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>5</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>RUT01</cbc:ResponseCode>
+        <cbc:Description>La validación del estado del RUT próximamente estará disponible.</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+  </cac:DocumentResponse>
+</ApplicationResponse>]]></cbc:Description>
+</cac:ExternalReference>
+</cac:Attachment>
+<cac:ResultOfVerification>
+<cbc:ValidatorID>Unidad Especial Direccion de Impuestos y Aduanas Nacionales</cbc:ValidatorID>
+<cbc:ValidationResultCode>02</cbc:ValidationResultCode>
+<cbc:ValidationDate>2025-07-07</cbc:ValidationDate>
+<cbc:ValidationTime>17:33:00-05:00</cbc:ValidationTime>
+</cac:ResultOfVerification>
+</cac:DocumentReference>
+</cac:ParentDocumentLineReference>
+</AttachedDocument>

@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<TfrxReport Tag="251" Version="5.2.3" DotMatrixReport="False" IniFile="\Software\Fast Reports" PreviewOptions.AllowEdit="False" PreviewOptions.Buttons="3577" PreviewOptions.Zoom="1" PrintOptions.Printer="Por defecto" PrintOptions.PrintOnSheet="0" ReportOptions.CreateDate="42208.4528933449" ReportOptions.Description.Text="" ReportOptions.LastChange="45793.6680588194" ScriptLanguage="PascalScript" ScriptText.Text="procedure mdProductosOnBeforePrint(Sender: TfrxComponent);&#13;&#10;begin&#13;&#10;   mdProductos.Visible := &#60;Detalle.&#34;PrecioVta&#34;&#62; &#60;&#62; 0;           &#13;&#10;   //mdProductos.Visible := &#60;Detalle.&#34;TipoRegId&#34;&#62; &#60;&#62; 'Q';                                                                      &#13;&#10;end;&#13;&#10;&#13;&#10;procedure GroupHeader1OnBeforePrint(Sender: TfrxComponent);&#13;&#10;begin&#13;&#10;   GroupHeader1.Visible := mdProductos.Visible;    &#13;&#10;end;&#13;&#10;&#13;&#10;begin&#13;&#10;  CargarLogoEmp(pcLogo);                                            &#13;&#10;end." ShowProgress="False" OnReportPrint="frInformeOnReportPrint">
+  <Datasets>
+    <item DataSet="dbInforme" DataSetName="Documento"/>
+    <item DataSet="dbDetalle" DataSetName="Detalle"/>
+    <item DataSet="dbEmpresa" DataSetName="Empresa"/>
+    <item DataSet="dbAdional1" DataSetName="Liquida"/>
+    <item DataSet="dbAdional2" DataSetName="DetalleQx"/>
+    <item DataSet="dbAdional3" DataSetName="Ordenes"/>
+  </Datasets>
+  <TfrxDataPage Name="Data" Height="1000" Left="0" Top="0" Width="1000"/>
+  <TfrxReportPage Name="Page1" PaperWidth="215.9" PaperHeight="279.4" PaperSize="256" LeftMargin="10" RightMargin="10" TopMargin="8" BottomMargin="5" ColumnWidth="0" ColumnPositions.Text="" LargeDesignHeight="True" HGuides.Text="" VGuides.Text="">
+    <TfrxPageHeader Name="PageHeader1" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="261.35436" Left="0" Top="18.89765" Width="740.409927">
+      <TfrxLineView Name="Line1" Left="0" Top="106" Width="740" Height="0" Color="8421504" Frame.Color="8421504" Frame.Typ="4" Frame.Width="0.5"/>
+      <TfrxMemoView Name="Memo14" Left="0" Top="238" Width="60" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Tahoma" Font.Style="1" ParentFont="False" VAlign="vaCenter" Text="CUPS"/>
+      <TfrxMemoView Name="Memo15" Left="68" Top="238" Width="360.7953" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Tahoma" Font.Style="1" ParentFont="False" VAlign="vaCenter" Text="DESCRIPCIÓN DEL SERVICIO"/>
+      <TfrxMemoView Name="Memo16" Left="491" Top="238" Width="39" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Tahoma" Font.Style="1" HAlign="haRight" ParentFont="False" VAlign="vaCenter" Text="CANT"/>
+      <TfrxMemoView Name="Memo17" Left="530" Top="238" Width="70" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Tahoma" Font.Style="1" HAlign="haRight" ParentFont="False" VAlign="vaCenter" Text="VLR UNIDAD"/>
+      <TfrxMemoView Name="Memo18" Left="600" Top="238" Width="70" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Tahoma" Font.Style="1" HAlign="haRight" ParentFont="False" VAlign="vaCenter" Text="VLR TOTAL"/>
+      <TfrxMemoView Name="Memo19" Left="670" Top="238" Width="70" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Tahoma" Font.Style="1" HAlign="haRight" ParentFont="False" VAlign="vaCenter" Text="VLR USUARIO"/>
+      <TfrxLineView Name="Line4" Left="0" Top="236" Width="740" Height="0" Color="8421504" Frame.Color="8421504" Frame.Typ="4" Frame.Width="0.5"/>
+      <TfrxMemoView Name="Memo51" Left="112" Top="113" Width="620.37848" Height="31.11812" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="1" Frame.Color="8421504" ParentFont="False" Text="[Documento.&#34;NumeroNit&#34;]-[Documento.&#34;Chequeo&#34;] [Documento.&#34;NombreFdo&#34;]">
+        <Formats>
+          <item/>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="Memo3" Left="4" Top="162" Width="100" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="1" Frame.Color="8421504" HAlign="haRight" ParentFont="False" Text="Paciente :"/>
+      <TfrxMemoView Name="Memo5" Left="4" Top="142" Width="100" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="1" Frame.Color="8421504" HAlign="haRight" ParentFont="False" Text="Identificación :"/>
+      <TfrxMemoView Name="Memo4" Left="4" Top="113" Width="100" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="1" Frame.Color="8421504" HAlign="haRight" ParentFont="False" Text="Facturado a :"/>
+      <TfrxMemoView Name="Memo7" Left="4" Top="182" Width="100" Height="16" AllowHTMLTags="True" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="1" Frame.Color="8421504" HAlign="haRight" ParentFont="False" Text="Contrato :"/>
+      <TfrxMemoView Name="Memo6" Left="112" Top="142" Width="328.50402" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="0" Frame.Color="8421504" ParentFont="False" Text="[Documento.&#34;TipoDocBen&#34;]-[Documento.&#34;NitBenefi&#34;]">
+        <Formats>
+          <item/>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="Memo12" Left="112" Top="162" Width="336" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="0" Frame.Color="8421504" ParentFont="False" Text="[Documento.&#34;NombreBen&#34;]">
+        <Formats>
+          <item/>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="Memo13" Left="112" Top="182" Width="336" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="0" Frame.Color="8421504" ParentFont="False" Text="[IIF(&#60;Documento.&#34;ContratoEnt&#34;&#62;='CON000','__',&#60;Documento.&#34;ContratoEnt&#34;&#62;)]"/>
+      <TfrxMemoView Name="Memo35" Left="468" Top="160.33859" Width="100" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="1" Frame.Color="8421504" HAlign="haRight" ParentFont="False" Text="Edad :"/>
+      <TfrxMemoView Name="Memo36" Left="468" Top="142" Width="100" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="1" Frame.Color="8421504" HAlign="haRight" ParentFont="False" Text="Sexo :"/>
+      <TfrxMemoView Name="Memo45" Left="576" Top="142" Width="160" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="0" Frame.Color="8421504" ParentFont="False" Text="[IIF(&#60;Documento.&#34;SexoMF&#34;&#62;='F','Femenino','Masculino')]"/>
+      <TfrxMemoView Name="Memo47" Left="576" Top="160.33859" Width="160" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="0" Frame.Color="8421504" ParentFont="False" Text="[Documento.&#34;EdadAA&#34;] Años [Documento.&#34;EdadMM&#34;] Meses [Documento.&#34;EdadDD&#34;] Días"/>
+      <TfrxMemoView Name="Memo1" Left="583.14966" Top="57.42517" Width="155.51175" Height="18" DisplayFormat.FormatStr="dd/mm/YYYY HH:MM" DisplayFormat.Kind="fkDateTime" Font.Charset="0" Font.Color="-16777208" Font.Height="-12" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" Text="Fecha de la Factura: "/>
+      <TfrxMemoView Name="Memo49" Left="612.28386" Top="77.25201" Width="102.59833" Height="18" DisplayFormat.FormatStr="dd/mm/YYYY HH:MM" DisplayFormat.Kind="fkDateTime" Font.Charset="0" Font.Color="-16777208" Font.Height="-12" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" Text="[FormatDateTime('dd/mm/yyyy',&#60;Documento.&#34;FechaDoc&#34;&#62;)]"/>
+      <TfrxLineView Name="Line2" Left="0" Top="256" Width="740" Height="0" Color="8421504" Frame.Color="8421504" Frame.Typ="4" Frame.Width="0.5"/>
+      <TfrxPictureView Name="pcLogo" Left="0" Top="0" Width="187.04731" Height="107.67718" HightQuality="False" Transparent="False" TransparentColor="16777215"/>
+      <TfrxMemoView Name="Memo8" Left="113.51979" Top="1" Width="390" Height="46" AllowHTMLTags="True" Font.Charset="0" Font.Color="-16777208" Font.Height="-12" Font.Name="Verdana" Font.Style="0" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="&#60;B&#62;[Empresa.&#34;NombreEmpr&#34;]&#60;/B&#62;&#13;&#10;N.I.T.: [Empresa.&#34;NumeroNit&#34;]-[Empresa.&#34;Chequeo&#34;]&#13;&#10;[Empresa.&#34;Direccion&#34;]">
+        <Formats>
+          <item/>
+          <item/>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="Memo9" Left="582.04762" Top="0" Width="151.73222" Height="48.23624" Font.Charset="0" Font.Color="536870911" Font.Height="-11" Font.Name="Verdana" Font.Style="1" Frame.Color="8421504" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="FACTURA ELECTRONICA DE VENTA:&#13;&#10;[Detalle.&#34;TipoDocId&#34;][Detalle.&#34;Documento&#34;]">
+        <Formats>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="Memo11" Left="113.50402" Top="48.47248" Width="371.10235" Height="57.33859" AllowHTMLTags="True" Font.Charset="0" Font.Color="-16777208" Font.Height="-12" Font.Name="Verdana" Font.Style="0" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="Resolución Facturación Electrónica DIAN No [Documento.&#34;ResolucNro&#34;] &#13;&#10;del [FormatDateTime('dd/mm/yyyy', &#60;Documento.&#34;FechaRes&#34;&#62;)] al [FormatDateTime('dd/mm/yyyy', &#60;Documento.&#34;VenceRes&#34;&#62;)] &#13;&#10; [IIF(&#60;Documento.&#34;TipoResol&#34;&#62; = 'A', 'Autoriza', 'Habilita')]  prefijo del [Documento.&#34;TipoDocId&#34;][Documento.&#34;NumeroIni&#34;] al [Documento.&#34;TipoDocId&#34;] [Documento.&#34;NumeroFin&#34;]">
+        <Formats>
+          <item/>
+          <item/>
+          <item/>
+          <item/>
+          <item/>
+          <item/>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxBarcode2DView Name="Barcode2D1" Left="464.88189709" Top="0" Width="31.08" Height="31.08" BarType="bcCodeQR" BarProperties.Encoding="qrAuto" BarProperties.QuietZone="0" BarProperties.ErrorLevels="ecL" BarProperties.PixelSize="4" DataField="CUFEStr" DataSet="dbInforme" DataSetName="Documento" Rotation="0" ShowText="False" Text="12345678" Zoom="0.37" FontScaled="True" QuietZone="0"/>
+      <TfrxMemoView Name="Memo33" Left="467.88219" Top="177.63791" Width="100" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="1" Frame.Color="8421504" HAlign="haRight" ParentFont="False" Text="Ingreso :"/>
+      <TfrxMemoView Name="Memo34" Left="573.70903" Top="177.63791" Width="160" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="0" Frame.Color="8421504" ParentFont="False" Text="[Documento.&#34;IngresoId&#34;]">
+        <Formats>
+          <item/>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="Memo31" Left="450" Top="238.10235" Width="39" Height="16" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Tahoma" Font.Style="1" HAlign="haRight" ParentFont="False" VAlign="vaCenter" Text="FECHA"/>
+    </TfrxPageHeader>
+    <TfrxReportSummary Name="ReportSummary1" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="304.72449" Left="0" Top="597.16574" Width="740.409927">
+      <TfrxMemoView Name="Memo37" Left="6.22047" Top="213.91342" Width="720" Height="28" StretchMode="smMaxHeight" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" Frame.Color="8421504" HAlign="haCenter" ParentFont="False" Text="Esta Factura de Venta se asimila para todos sus efectos a la Letra de Cambio. Art.774 del C.C. El no pago en su vencimiento nos autoriza a cobrar intereses de mora por el máximo permitido por la Ley (Art.855 del C.C)"/>
+      <TfrxShapeView Name="Shape1" Left="430" Top="16" Width="310" Height="136.55906" Frame.Color="8421504" Frame.ShadowColor="12632256" Frame.ShadowWidth="0" Frame.Width="0.5"/>
+      <TfrxMemoView Name="Memo26" Left="434" Top="22" Width="200" Height="16" StretchMode="smMaxHeight" DisplayFormat.FormatStr="%2.2m" DisplayFormat.Kind="fkNumeric" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="1" HAlign="haRight" ParentFont="False" Text="Total Facturado $ :"/>
+      <TfrxMemoView Name="Memo28" Left="433" Top="90" Width="200" Height="16" StretchMode="smMaxHeight" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="1" HAlign="haRight" ParentFont="False" Text="Facturado a la Aseguradora $ :"/>
+      <TfrxMemoView Name="Memo29" Left="434" Top="64" Width="200" Height="26" StretchMode="smMaxHeight" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="1" HAlign="haRight" ParentFont="False" Text="Total [Liquida.&#34;FPAGO1&#34;] $ :"/>
+      <TfrxMemoView Name="Memo30" Left="435" Top="108.77953" Width="200" Height="16" StretchMode="smMaxHeight" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="1" HAlign="haRight" ParentFont="False" Text="Total [Liquida.&#34;FPAGO2&#34;] $ :"/>
+      <TfrxMemoView Name="Memo32" Left="434" Top="42" Width="200" Height="16" StretchMode="smMaxHeight" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="1" HAlign="haRight" ParentFont="False" Text="Total I.V.A. $ :"/>
+      <TfrxMemoView Name="Memo27" Left="642" Top="22" Width="90" Height="16" AllowHTMLTags="True" DisplayFormat.FormatStr="%2.0n" DisplayFormat.Kind="fkNumeric" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="0" HAlign="haRight" ParentFont="False" Text="[Documento.&#34;ValorTOT&#34;]"/>
+      <TfrxMemoView Name="Memo38" Left="643" Top="89" Width="89" Height="26" AllowHTMLTags="True" DisplayFormat.FormatStr="%2.0n" DisplayFormat.Kind="fkNumeric" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="0" HAlign="haRight" ParentFont="False" Text="[(&#60;Documento.&#34;ValorEPS&#34;&#62; -&#60;Documento.&#34;ValorMOD&#34;&#62;) + &#60;Documento.&#34;ValorOFR&#34;&#62;]"/>
+      <TfrxMemoView Name="Memo39" Left="642" Top="62" Width="90" Height="16" AllowHTMLTags="True" DisplayFormat.FormatStr="%2.0n" DisplayFormat.Kind="fkNumeric" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="0" HAlign="haRight" ParentFont="False" Text="[Liquida.&#34;VPAGO1&#34;]"/>
+      <TfrxMemoView Name="Memo40" Left="640" Top="112.33859" Width="92" Height="16" AllowHTMLTags="True" DisplayFormat.FormatStr="%2.0n" DisplayFormat.Kind="fkNumeric" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="0" HAlign="haRight" ParentFont="False" Text="[Liquida.&#34;VPAGO2&#34;]"/>
+      <TfrxMemoView Name="Memo42" Left="642" Top="42" Width="90" Height="16" AllowHTMLTags="True" DisplayFormat.FormatStr="%2.2m" DisplayFormat.Kind="fkNumeric" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="0" HAlign="haRight" ParentFont="False" Text="0"/>
+      <TfrxShapeView Name="Shape2" Left="0" Top="16" Width="430" Height="136.69295" Frame.Color="8421504" Frame.ShadowColor="12632256" Frame.ShadowWidth="0" Frame.Width="0.5"/>
+      <TfrxMemoView Name="Memo2" Left="2.77953" Top="22.67718" Width="413.66141" Height="42" AllowHTMLTags="True" Font.Charset="1" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="0" ParentFont="False" Text="&#60;b&#62;VALOR EN LETRAS:&#60;/b&#62; [MontoEscrito(&#60;Documento.&#34;ValorTOT&#34;&#62;)] PESOS">
+        <Formats>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="Memo10" Left="3.77953" Top="60.47248" Width="413.66141" Height="79.7953" AllowHTMLTags="True" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" ParentFont="False" Text="Fecha Impresión: [FormatDateTime('dd/mm/yyyy hh:nn', &#60;Date&#62; + &#60;Time&#62;)] &#13;&#10;Fecha envío DIAN: [Documento.&#34;FechaFirma&#34;]&#13;&#10;&#13;&#10;REPRESENTACIÓN GRÁFICA DE LA FACTURA  [Documento.&#34;TipoDocId&#34;]-[Documento.&#34;Documento&#34;]  &#13;&#10;CUFE: [Documento.&#34;CUFE&#34;]">
+        <Formats>
+          <item/>
+          <item/>
+          <item/>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="Memo55" Left="338.22851" Top="189.63791" Width="101.60637" Height="18.89765" Font.Charset="1" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="0" ParentFont="False" VAlign="vaCenter" Text="Firma de Usuario:"/>
+      <TfrxLineView Name="Line3" Left="442.83488" Top="202.31509" Width="256.34663" Height="0" Color="0" Frame.Color="8421504" Frame.Typ="4"/>
+      <TfrxMemoView Name="Memo64" Left="5.77953" Top="193.33091126" Width="49.82653" Height="15.54329" AllowHTMLTags="True" Font.Charset="1" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="0" ParentFont="False" Text="Elaboró:"/>
+      <TfrxMemoView Name="Memo85" Left="55.29134102" Top="193.63791" Width="205.98423488" Height="15.54329" AllowHTMLTags="True" Font.Charset="1" Font.Color="-16777208" Font.Height="-11" Font.Name="Verdana" Font.Style="0" Frame.Typ="8" ParentFont="False" Text="[Documento.&#34;NombreUsr&#34;]">
+        <Formats>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="Memo66" Left="5.77953" Top="280.78757" Width="720" Height="16.66141" StretchMode="smMaxHeight" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" Frame.Color="8421504" HAlign="haCenter" ParentFont="False" Text="Impreso por Kubapp - Software Administrativo y Financiero - Enkube S.A.S Nit. 900.843.846"/>
+      <TfrxMemoView Name="Memo70" Left="81.14966" Top="165.84261" Width="455.5436" Height="20.89765" Font.Charset="1" Font.Color="-16777208" Font.Height="-11" Font.Name="Arial" Font.Style="0" ParentFont="False" Text="[Documento.&#34;Descripcion&#34;]"/>
+      <TfrxMemoView Name="Memo50" Left="3.77953" Top="166.1812" Width="75.5906" Height="18.89765" Font.Charset="1" Font.Color="-16777208" Font.Height="-11" Font.Name="Arial" Font.Style="1" ParentFont="False" Text="Observación:"/>
+      <TfrxMemoView Name="Memo56" Left="6.04724409" Top="247.55133" Width="720" Height="24.22047" StretchMode="smMaxHeight" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" Frame.Color="8421504" HAlign="haCenter" ParentFont="False" Text="NO Practicar Retención en la Fuente, el 11/03/2020 la entidad se acoge al Art N° 268 de la ley 1955 de 2019 Decreto 2122 de 2019. Zona Especial Social Económica (ZESE) NO practicar Retención ICA, Actividad no grabada. Fecha constitución 22/06/2014"/>
+    </TfrxReportSummary>
+    <TfrxMasterData Name="mdProductos" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="75" Left="0" Top="385.51206" Width="740.409927" OnBeforePrint="mdProductosOnBeforePrint" ColumnWidth="0" ColumnGap="0" DataSet="dbDetalle" DataSetName="Detalle" PrintIfDetailEmpty="True" RowCount="0" Stretched="True">
+      <TfrxMemoView Name="Memo20" Left="-2.23624" Top="2" Width="69" Height="16" StretchMode="smMaxHeight" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="0" ParentFont="False" Text="[IIF(&#60;Detalle.&#34;TipoRegId&#34;&#62;='M',&#60;Detalle.&#34;CodigoCUM&#34;&#62;,&#60;Detalle.&#34;CodigoProd&#34;&#62;)]"/>
+      <TfrxMemoView Name="Memo22" Left="483" Top="2" Width="47" Height="16" StretchMode="smMaxHeight" DisplayFormat.FormatStr="%2.0n" DisplayFormat.Kind="fkNumeric" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="0" HAlign="haRight" ParentFont="False" Text="[Detalle.&#34;Cantidad&#34;]"/>
+      <TfrxMemoView Name="Memo23" Left="530" Top="2" Width="70" Height="16" StretchMode="smMaxHeight" DisplayFormat.FormatStr="%2.0n" DisplayFormat.Kind="fkNumeric" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="0" HAlign="haRight" ParentFont="False" Text="[Detalle.&#34;PrecioVta&#34;]"/>
+      <TfrxMemoView Name="Memo24" Left="600" Top="2" Width="70" Height="16" StretchMode="smMaxHeight" DisplayFormat.FormatStr="%2.0n" DisplayFormat.Kind="fkNumeric" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="0" HAlign="haRight" ParentFont="False" Text="[&#60;Detalle.&#34;ValorTOT&#34;&#62;]"/>
+      <TfrxMemoView Name="Memo25" Left="670" Top="2" Width="70" Height="16" StretchMode="smMaxHeight" DisplayFormat.FormatStr="%2.0n" DisplayFormat.Kind="fkNumeric" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="0" HAlign="haRight" ParentFont="False" Text="[Detalle.&#34;ValorUSR&#34;]"/>
+      <TfrxMemoView Name="Memo21" Left="71.76376" Top="2" Width="362.81107" Height="36" StretchMode="smMaxHeight" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="0" ParentFont="False" Text="[Detalle.&#34;CodigoTar&#34;]-[&#60;Detalle.&#34;Descripcion&#34;&#62;] &#13;&#10;AUTORIZACION: [Detalle.&#34;AutorizaNro&#34;]">
+        <Formats>
+          <item/>
+          <item/>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="DocumentoValeNro" Left="155" Top="42.48794" Width="281.11039" Height="22.89765" DataField="ValeNro" DataSet="dbInforme" DataSetName="Documento" Font.Charset="1" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="0" ParentFont="False" Text="[Documento.&#34;ValeNro&#34;]"/>
+      <TfrxMemoView Name="Memo59" Left="448" Top="1.86611" Width="119" Height="16" DisplayFormat.FormatStr="dd/mm/yyyy" DisplayFormat.Kind="fkDateTime" Font.Charset="0" Font.Color="-16777208" Font.Height="-11" Font.Name="Tahoma" Font.Style="0" Frame.Color="12632256" Frame.ShadowWidth="0" Frame.Width="0.5" ParentFont="False" VAlign="vaCenter" Text="[Detalle.&#34;FechaNov&#34;]"/>
+    </TfrxMasterData>
+    <TfrxPageFooter Name="PageFooter1" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="30" Left="0" Top="925.98485" Width="740.409927">
+      <TfrxMemoView Name="Memo44" Left="0" Top="4" Width="617.63791" Height="24" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" ParentFont="False" Text="[Empresa.&#34;NombreEmpr&#34;]  NIT: [FormatFloat('#,##0',&#60;Empresa.&#34;NumeroNit&#34;&#62;)]-[Empresa.&#34;Chequeo&#34;]&#13;&#10;[&#60;Empresa.&#34;Direccion&#34;&#62;]  TEL: [&#60;Empresa.&#34;Telefono&#34;&#62;]">
+        <Formats>
+          <item/>
+          <item/>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="Memo46" Left="640" Top="4" Width="100" Height="18" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Tahoma" Font.Style="0" HAlign="haRight" ParentFont="False" Text="Página [Page]">
+        <Formats>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxLineView Name="Line9" Left="0" Top="2" Width="740" Height="0" Color="0" Frame.Color="8421504" Frame.Width="0.5" Diagonal="True"/>
+    </TfrxPageFooter>
+    <TfrxGroupHeader Name="GroupHeader1" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="23" Left="0" Top="340.1577" Width="740.409927" OnBeforePrint="GroupHeader1OnBeforePrint" Condition="Detalle.&#34;FechaNov&#34;"/>
+    <TfrxGroupFooter Name="GroupFooter1" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="10" Left="0" Top="483.77984" Width="740.409927"/>
+    <TfrxDetailData Name="DetailData1" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="18" Left="0" Top="517.79561" Width="740.409927" ColumnWidth="0" ColumnGap="0" DataSet="dbAdional2" DataSetName="DetalleQx" Filter="&#60;DetalleQx.&#34;ItemId&#34;&#62; = &#60;Detalle.&#34;ItemId&#34;&#62;" RowCount="0">
+      <TfrxMemoView Name="Memo52" Left="114" Top="2" Width="330.86611" Height="16" StretchMode="smMaxHeight" DataField="NombreProd" DataSet="dbAdional2" DataSetName="DetalleQx" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Tahoma" Font.Style="0" ParentFont="False" Text="[DetalleQx.&#34;NombreProd&#34;]"/>
+      <TfrxMemoView Name="Memo53" Left="529.74799" Top="2" Width="70" Height="16" StretchMode="smMaxHeight" DataField="ValorTOT" DataSet="dbAdional2" DataSetName="DetalleQx" DisplayFormat.FormatStr="%2.0n" DisplayFormat.Kind="fkNumeric" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Tahoma" Font.Style="0" HAlign="haRight" ParentFont="False" Text="[DetalleQx.&#34;ValorTOT&#34;]"/>
+      <TfrxMemoView Name="Memo54" Left="459.74799" Top="0" Width="70" Height="16" StretchMode="smMaxHeight" DataField="Porcentaje" DataSet="dbAdional2" DataSetName="DetalleQx" DisplayFormat.FormatStr="0 %" DisplayFormat.Kind="fkNumeric" Font.Charset="0" Font.Color="-16777208" Font.Height="-9" Font.Name="Tahoma" Font.Style="0" HAlign="haRight" ParentFont="False" Text="[DetalleQx.&#34;Porcentaje&#34;]"/>
+    </TfrxDetailData>
+  </TfrxReportPage>
+</TfrxReport>

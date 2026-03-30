@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<TfrxReport Tag="359" Version="5.2.3" DotMatrixReport="False" IniFile="\Software\Fast Reports" PreviewOptions.AllowEdit="False" PreviewOptions.Buttons="3577" PreviewOptions.Zoom="1" PrintOptions.Collate="False" PrintOptions.Printer="Por defecto" PrintOptions.PrintOnSheet="0" ReportOptions.CreateDate="45385.6844932176" ReportOptions.Description.Text="" ReportOptions.LastChange="45400.5826528009" ScriptLanguage="PascalScript" ScriptText.Text="procedure GroupFooter1OnBeforePrint(Sender: TfrxComponent);&#13;&#10;begin&#13;&#10;   if &#60;Citas.&#34;ArchivoId&#34;&#62; &#62;0 then&#13;&#10;    CargarFirmaPac(pcFirmaPac,&#60;Citas.&#34;ArchivoId&#34;&#62;,&#60;Citas.&#34;ItemArchId&#34;&#62;)&#13;&#10; else&#13;&#10;   pcFirmaPac.Picture := ImgVacia.Picture;                                                  &#13;&#10;      &#13;&#10;  CargarFirmaUsr(pcFirma,&#60;Citas.&#34;UsuarioId&#34;&#62;);&#13;&#10;  &#13;&#10;end;&#13;&#10;&#13;&#10;&#13;&#10;procedure GroupFooter2OnBeforePrint(Sender: TfrxComponent);&#13;&#10;begin&#13;&#10;   if &#60;Citas.&#34;ArchivoId&#34;&#62; &#62;0 then&#13;&#10;    CargarFirmaPac(FirmaPac2,&#60;Citas.&#34;ArchivoId&#34;&#62;,&#60;Citas.&#34;ItemArchId&#34;&#62;)&#13;&#10; else&#13;&#10;   pcFirmaPac.Picture := ImgVacia.Picture;                                                  &#13;&#10;end;&#13;&#10;&#13;&#10;begin&#13;&#10;  CargarLogoEmp(pcLogo);&#13;&#10;  CargarLogoEmp(PcLogo2);      &#13;&#10;end." ShowProgress="False">
+  <Datasets>
+    <item DataSet="dbInforme" DataSetName="Citas"/>
+    <item DataSet="dbEmpresa" DataSetName="Empresa"/>
+    <item DataSet="dbParams" DataSetName="Params"/>
+  </Datasets>
+  <TfrxDataPage Name="Data" Height="1000" Left="0" Top="0" Width="1000"/>
+  <TfrxReportPage Name="Page1" PaperWidth="215.9" PaperHeight="279.4" PaperSize="1" LeftMargin="10" RightMargin="10" TopMargin="10" BottomMargin="10" ColumnWidth="0" ColumnPositions.Text="" HGuides.Text="" VGuides.Text="">
+    <TfrxPageHeader Name="PageHeader1" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="86.03154" Left="0" Top="18.89765" Width="740.409927" OnBeforePrint="PageHeader1OnBeforePrint" Stretched="True">
+      <TfrxPictureView Name="pcLogo" Left="0.55906" Top="2.55906" Width="128.50402" Height="79.37013" HightQuality="False" Transparent="False" TransparentColor="16777215"/>
+      <TfrxLineView Name="Line1" Left="0" Top="1.89765" Width="740.40944882" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxLineView Name="Line2" Left="131.3859" Top="1.89765" Width="0" Height="79.37013" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line3" Left="566.9295" Top="1.89765" Width="0" Height="79.37013" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line4" Left="0" Top="82.48825" Width="740.409448818898" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxLineView Name="Line5" Left="131.16543" Top="56.91342" Width="608.50433" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxLineView Name="Line6" Left="566.9295" Top="22.89765" Width="173.48031496063" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxMemoView Name="Memo1" Left="132.28355" Top="2.55906" Width="434.64595" Height="49.13389" Font.Charset="1" Font.Color="-16777208" Font.Height="-12" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="EDUCACION E INFORMACION&#13;&#10;AL USUARIO"/>
+      <TfrxMemoView Name="Memo5" Left="132.28355" Top="56.13389" Width="434.64595" Height="26.45671" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="PROCESO: SIAU"/>
+      <TfrxMemoView Name="Memo6" Left="567.48856" Top="2.77953" Width="173.85838" Height="18.89765" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="Código: PSIAU-FO-07"/>
+      <TfrxMemoView Name="Memo7" Left="567.26809" Top="22.67718" Width="173.85838" Height="30.23624" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="Fecha de Aprobación: &#13;&#10;21-11-2023"/>
+      <TfrxMemoView Name="Memo8" Left="567.26809" Top="57.13389" Width="173.85838" Height="22.67718" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="Versión: 01"/>
+      <TfrxLineView Name="Line7" Left="0" Top="2" Width="0" Height="79.37013" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line8" Left="739.89023" Top="2" Width="0" Height="79.37013" Color="0" Frame.Typ="1"/>
+    </TfrxPageHeader>
+    <TfrxMasterData Name="MasterData1" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="0" Left="0" Top="445.98454" Width="740.409927" OnAfterPrint="MasterData1OnAfterPrint" OnBeforePrint="MasterData1OnBeforePrint" ColumnWidth="0" ColumnGap="0" DataSet="dbInforme" DataSetName="Citas" RowCount="0" Stretched="True"/>
+    <TfrxGroupHeader Name="GroupHeader1" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="257.44898" Left="0" Top="166.29932" Width="740.409927" Condition="IntToStr(&#60;Citas.&#34;RegistroId&#34;&#62;)+IntToStr(&#60;Citas.&#34;AtencionId&#34;&#62;)+IntToStr(&#60;Citas.&#34;ProductoId&#34;&#62;)" ReprintOnNewPage="True" ResetPageNumbers="True" StartNewPage="True" Stretched="True">
+      <TfrxMemoView Name="Memo9" Left="0" Top="11.33859" Width="139.84261" Height="26.45671" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="NOMBRE:"/>
+      <TfrxLineView Name="Line11" Left="0.22047" Top="38.7953" Width="740.40944882" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxMemoView Name="Memo10" Left="143.84261" Top="11.33859" Width="283.46475" Height="26.45671" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" GapX="12" ParentFont="False" VAlign="vaCenter" Text="[Citas.&#34;NombreBen&#34;]">
+        <Formats>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="Memo11" Left="437.77984" Top="11.33859" Width="136.06308" Height="26.45671" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="IDENTIFICACIÓN:"/>
+      <TfrxMemoView Name="Memo12" Left="568.70903" Top="11.33859" Width="166.29932" Height="26.45671" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" GapX="12" ParentFont="False" VAlign="vaCenter" Text="[Citas.&#34;TipoDoc&#34;] - [Citas.&#34;NumeroNit&#34;]"/>
+      <TfrxMemoView Name="Memo17" Left="0.22047" Top="38.5906" Width="139.84261" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="FECHA ATENCIÓN:"/>
+      <TfrxMemoView Name="Memo18" Left="143.84261" Top="38.5906" Width="283.46475" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" GapX="12" ParentFont="False" VAlign="vaCenter" Text="[Citas.&#34;FechaCta&#34;]">
+        <Formats>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="Memo19" Left="438.64595" Top="38.5906" Width="136.06299213" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="AUTORIZACION:"/>
+      <TfrxMemoView Name="Memo20" Left="568.70903" Top="38.5906" Width="166.29932" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" GapX="12" ParentFont="False" VAlign="vaCenter" Text="[Citas.&#34;AutorizaNro&#34;]"/>
+      <TfrxLineView Name="Line12" Left="0.22047" Top="95.16543" Width="740.40944882" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxLineView Name="Line13" Left="140.06308" Top="11.77953" Width="0" Height="83.14966" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line14" Left="438.64595" Top="11.77953" Width="0" Height="52.91342" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line15" Left="567.14997" Top="11.77953" Width="0" Height="52.91342" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line16" Left="740.66976" Top="11.77953" Width="0" Height="245.66945" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line17" Left="0.22047" Top="11.77953" Width="0" Height="245.66945" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line9" Left="0" Top="11.33859" Width="740.40944882" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxMemoView Name="Memo23" Left="1.25201" Top="66.14966" Width="139.84261" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="PROCEDIMIENTO:"/>
+      <TfrxMemoView Name="Memo24" Left="144.87415" Top="66.14966" Width="582.04762" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" GapX="12" ParentFont="False" VAlign="vaCenter" Text="[Citas.&#34;CodigoProd&#34;] - [Citas.&#34;NombreProd&#34;]"/>
+      <TfrxLineView Name="Line18" Left="0" Top="64.94496" Width="740.40944882" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxMemoView Name="Memo2" Left="5.66929134" Top="105.82684" Width="740.78788" Height="139.84261" Font.Charset="1" Font.Color="-16777208" Font.Height="-13" Font.Name="Verdana" Font.Style="0" HAlign="haBlock" ParentFont="False" VAlign="vaBottom" Text="Se brinda educación al paciente sobre Riesgo de Caidas, Prevención de lesiones de úlceras por presión,&#13;&#10;Notificación de alergias y sobre el lavado adecuado de lavado de manos.&#13;&#10;&#13;&#10;Se informa sobre los Derechos y Deberes en Salud de los usuarios y Cuidador.&#13;&#10;&#13;&#10;Se informa los Canales de Comunicación  para atención del usuario han sido unificados en un solo numero&#13;&#10;PBX: 3168343174, para recepción de PQRFS (SIAU: Opcion 6).&#13;&#10;&#13;&#10;Se le Informa al paciente de la importancia de mantener actualizado los datos personales."/>
+    </TfrxGroupHeader>
+    <TfrxGroupFooter Name="GroupFooter1" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="102.04731" Left="0" Top="468.66172" Width="740.409927" OnBeforePrint="GroupFooter1OnBeforePrint">
+      <TfrxPictureView Name="pcFirma" Left="510.23655" Top="5.33859" Width="200.31509" Height="79.37013" HightQuality="False" Transparent="False" TransparentColor="16777215"/>
+      <TfrxPictureView Name="pcFirmaPac" Left="34.01577" Top="3.33859" Width="200.31509" Height="79.37013" Center="True" HightQuality="True" Transparent="False" TransparentColor="16777215"/>
+      <TfrxMemoView Name="Memo31" Left="510.23655" Top="57.5906" Width="196.53556" Height="18.89765" StretchMode="smMaxHeight" Clipped="False" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" HAlign="haCenter" ParentFont="False" VAlign="vaBottom" Text="[Citas.&#34;Responsable&#34;]&#13;&#10;[IIF(&#60;Citas.&#34;TarjetaNro&#34;&#62;&#60;&#62;'',&#60;Citas.&#34;TarjetaNro&#34;&#62;,&#60;Citas.&#34;NitResponsable&#34;&#62;)]"/>
+      <TfrxMemoView Name="Memo22" Left="34.01577" Top="57.5906" Width="196.53556" Height="18.89765" StretchMode="smMaxHeight" Clipped="False" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" HAlign="haCenter" ParentFont="False" VAlign="vaBottom" Text="[IIF(&#60;Citas.&#34;TipoArch&#34;&#62;='P',&#60;Citas.&#34;NombreBen&#34;&#62;,&#60;Citas.&#34;Acompanante&#34;&#62;)]&#13;&#10;[IIF(&#60;Citas.&#34;TipoArch&#34;&#62;='P','Paciente',IIF(&#60;Citas.&#34;TipoArch&#34;&#62;='A','Acompañante',IIF(&#60;Citas.&#34;TipoArch&#34;&#62;='F','Familiar','')))]">
+        <Formats>
+          <item/>
+          <item/>
+          <item/>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxLineView Name="Line38" Left="740.1107" Top="0" Width="0" Height="94.48825" StretchMode="smMaxHeight" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line10" Left="0" Top="94.48825" Width="740.40944882" Height="0" StretchMode="smMaxHeight" Color="0" Frame.Typ="4"/>
+      <TfrxLineView Name="Line37" Left="0.11812" Top="0" Width="0" Height="94.48825" StretchMode="smMaxHeight" Color="0" Frame.Typ="1"/>
+    </TfrxGroupFooter>
+    <TfrxPictureView Name="ImgVacia" Left="298.58287" Top="585.82715" Width="94.48825" Height="18.89765" Visible="False" HightQuality="False" Transparent="False" TransparentColor="16777215"/>
+  </TfrxReportPage>
+  <TfrxReportPage Name="Page2" PaperWidth="215.9" PaperHeight="279.4" PaperSize="256" LeftMargin="10" RightMargin="10" TopMargin="10" BottomMargin="10" ColumnWidth="0" ColumnPositions.Text="" HGuides.Text="" VGuides.Text="">
+    <TfrxPageHeader Name="PageHeader2" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="86.03154" Left="0" Top="18.89765" Width="740.409927" OnBeforePrint="PageHeader1OnBeforePrint" Stretched="True">
+      <TfrxPictureView Name="PcLogo2" Left="0.55906" Top="2.55906" Width="128.50402" Height="79.37013" HightQuality="False" Transparent="False" TransparentColor="16777215"/>
+      <TfrxLineView Name="Line19" Left="0" Top="1.89765" Width="740.40944882" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxLineView Name="Line20" Left="131.3859" Top="1.89765" Width="0" Height="79.37013" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line21" Left="566.9295" Top="1.89765" Width="0" Height="79.37013" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line22" Left="0" Top="82.48825" Width="740.409448818898" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxLineView Name="Line23" Left="131.16543" Top="56.91342" Width="608.50433" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxLineView Name="Line24" Left="566.9295" Top="22.89765" Width="173.48031496063" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxMemoView Name="Memo3" Left="132.28355" Top="2.55906" Width="434.64595" Height="49.13389" Font.Charset="1" Font.Color="-16777208" Font.Height="-12" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="COMPROBANTE DE RECIBIDO DEL USUARIO"/>
+      <TfrxMemoView Name="Memo4" Left="132.28355" Top="56.13389" Width="434.64595" Height="26.45671" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="PROCESO: GESTION FINANCIERA"/>
+      <TfrxMemoView Name="Memo13" Left="567.48856" Top="2.77953" Width="173.85838" Height="18.89765" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="Código: PGF-FO-08"/>
+      <TfrxMemoView Name="Memo14" Left="567.26809" Top="22.67718" Width="173.85838" Height="30.23624" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="Fecha de Aprobación: &#13;&#10;10/08/2023"/>
+      <TfrxMemoView Name="Memo15" Left="567.26809" Top="57.13389" Width="173.85838" Height="22.67718" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="Versión: 02"/>
+      <TfrxLineView Name="Line25" Left="0" Top="2" Width="0" Height="79.37013" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line26" Left="739.89023" Top="2" Width="0" Height="79.37013" Color="0" Frame.Typ="1"/>
+    </TfrxPageHeader>
+    <TfrxMasterData Name="MasterData2" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="0" Left="0" Top="362.83488" Width="740.409927" OnAfterPrint="MasterData1OnAfterPrint" OnBeforePrint="MasterData1OnBeforePrint" ColumnWidth="0" ColumnGap="0" DataSet="dbInforme" DataSetName="Citas" RowCount="0" Stretched="True"/>
+    <TfrxGroupHeader Name="GroupHeader2" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="174.29932" Left="0" Top="166.29932" Width="740.409927" Condition="IntToStr(&#60;Citas.&#34;RegistroId&#34;&#62;)+IntToStr(&#60;Citas.&#34;AtencionId&#34;&#62;)+IntToStr(&#60;Citas.&#34;ProductoId&#34;&#62;)" ReprintOnNewPage="True" ResetPageNumbers="True" StartNewPage="True" Stretched="True">
+      <TfrxMemoView Name="Memo16" Left="0" Top="11.33859" Width="139.84261" Height="26.45671" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="NOMBRE:"/>
+      <TfrxLineView Name="Line27" Left="0.22047" Top="38.7953" Width="740.40944882" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxMemoView Name="Memo21" Left="143.84261" Top="11.33859" Width="283.46475" Height="26.45671" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" GapX="12" ParentFont="False" VAlign="vaCenter" Text="[Citas.&#34;NombreBen&#34;]">
+        <Formats>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="Memo25" Left="437.77984" Top="11.33859" Width="136.06308" Height="26.45671" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="IDENTIFICACIÓN:"/>
+      <TfrxMemoView Name="Memo26" Left="568.70903" Top="11.33859" Width="166.29932" Height="26.45671" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" GapX="12" ParentFont="False" VAlign="vaCenter" Text="[Citas.&#34;TipoDoc&#34;] - [Citas.&#34;NumeroNit&#34;]"/>
+      <TfrxMemoView Name="Memo27" Left="0.22047" Top="38.5906" Width="139.84261" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="FECHA ATENCIÓN:"/>
+      <TfrxMemoView Name="Memo28" Left="143.84261" Top="38.5906" Width="283.46475" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" GapX="12" ParentFont="False" VAlign="vaCenter" Text="[Citas.&#34;FechaCta&#34;]">
+        <Formats>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxMemoView Name="Memo29" Left="438.64595" Top="38.5906" Width="136.06299213" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="INGRESO NRo.:"/>
+      <TfrxMemoView Name="Memo30" Left="568.70903" Top="38.5906" Width="166.29932" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" GapX="12" ParentFont="False" VAlign="vaCenter" Text="[Citas.&#34;IngresoId&#34;]"/>
+      <TfrxLineView Name="Line28" Left="0.22047" Top="95.16543" Width="740.40944882" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxLineView Name="Line29" Left="140.06308" Top="11.77953" Width="0" Height="83.14966" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line30" Left="438.64595" Top="11.77953" Width="0" Height="52.91342" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line31" Left="567.14997" Top="11.77953" Width="0" Height="52.91342" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line32" Left="740.66976" Top="11.77953" Width="0" Height="162.51979" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line33" Left="0.22047" Top="11.77953" Width="0" Height="162.51979" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line34" Left="0" Top="11.33859" Width="740.40944882" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxMemoView Name="Memo32" Left="1.25201" Top="66.14966" Width="139.84261" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="1" HAlign="haCenter" ParentFont="False" VAlign="vaCenter" Text="PROCEDIMIENTO:"/>
+      <TfrxMemoView Name="Memo33" Left="144.87415" Top="66.14966" Width="582.04762" Height="26.45669291" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" GapX="12" ParentFont="False" VAlign="vaCenter" Text="[Citas.&#34;CodigoProd&#34;] - [Citas.&#34;NombreProd&#34;]"/>
+      <TfrxLineView Name="Line35" Left="0" Top="64.94496" Width="740.40944882" Height="0" Color="0" Frame.Typ="4"/>
+      <TfrxMemoView Name="Memo34" Left="5.77953" Top="105.82684" Width="729.44929" Height="68.03154" Clipped="False" Font.Charset="1" Font.Color="-16777208" Font.Height="-13" Font.Name="Verdana" Font.Style="0" HAlign="haBlock" ParentFont="False" Text="Confirmo como paciente o responsable del paciente, que recibí a satisfacción los servicios prestados en esta atención por la IPS CLINICAL HOUSE, y facturados mediante el presente titulo valor; por lo cual firmo este formato."/>
+    </TfrxGroupHeader>
+    <TfrxGroupFooter Name="GroupFooter2" FillType="ftBrush" FillGap.Top="0" FillGap.Left="0" FillGap.Bottom="0" FillGap.Right="0" Height="94.48825" Left="0" Top="385.51206" Width="740.409927" OnBeforePrint="GroupFooter2OnBeforePrint">
+      <TfrxPictureView Name="FirmaPac2" Left="34.01577" Top="3.33859" Width="200.31509" Height="79.37013" Center="True" HightQuality="True" Transparent="False" TransparentColor="16777215"/>
+      <TfrxMemoView Name="Memo36" Left="34.01577" Top="57.5906" Width="196.53556" Height="18.89765" StretchMode="smMaxHeight" Clipped="False" Font.Charset="1" Font.Color="-16777208" Font.Height="-9" Font.Name="Verdana" Font.Style="0" HAlign="haCenter" ParentFont="False" VAlign="vaBottom" Text="[IIF(&#60;Citas.&#34;TipoArch&#34;&#62;='P',&#60;Citas.&#34;NombreBen&#34;&#62;,&#60;Citas.&#34;Acompanante&#34;&#62;)]&#13;&#10;[IIF(&#60;Citas.&#34;TipoArch&#34;&#62;='P','Paciente',IIF(&#60;Citas.&#34;TipoArch&#34;&#62;='A','Acompañante',IIF(&#60;Citas.&#34;TipoArch&#34;&#62;='F','Familiar','')))]">
+        <Formats>
+          <item/>
+          <item/>
+          <item/>
+          <item/>
+          <item/>
+        </Formats>
+      </TfrxMemoView>
+      <TfrxLineView Name="Line36" Left="0" Top="93.92919" Width="740.40944882" Height="0" StretchMode="smMaxHeight" Color="0" Frame.Typ="4"/>
+      <TfrxLineView Name="Line39" Left="0" Top="0" Width="0" Height="94.48825" StretchMode="smMaxHeight" Color="0" Frame.Typ="1"/>
+      <TfrxLineView Name="Line40" Left="740.66976" Top="0" Width="0" Height="94.48825" StretchMode="smMaxHeight" Color="0" Frame.Typ="1"/>
+    </TfrxGroupFooter>
+  </TfrxReportPage>
+</TfrxReport>
